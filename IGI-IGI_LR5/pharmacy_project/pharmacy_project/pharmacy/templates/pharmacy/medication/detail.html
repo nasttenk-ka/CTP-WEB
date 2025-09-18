@@ -1,0 +1,59 @@
+{% extends "pharmacy/base.html" %}
+
+{% block title %}{{ medication.name }}{% endblock %}
+
+{% block content %}
+<main class="container">
+    <section class="row">
+        <aside class="col-md-4">
+            {% if medication.photo %}
+            <img src="{{ medication.photo.url }}" class="img-fluid rounded" alt="{{ medication.name }}">
+            {% endif %}
+        </aside>
+        <article class="col-md-8">
+            <h1 class="mb-4">{{ medication.name }}</h1>
+            <p class="lead">{{ medication.description }}</p>
+            
+            <section class="card mb-4">
+                <section class="card-body">
+                    <h2 class="card-title h5">Информация о препарате</h2>
+                    <p><strong>Цена:</strong> {{ medication.price }} руб.</p>
+                    <p><strong>Отдел:</strong> {{ medication.department.name }}</p>
+                    <p><strong>Поставщик:</strong> {{ medication.supplier.name }}</p>
+                    <p><strong>Наличие:</strong> 
+                        {% if medication.stock > 0 %}
+                            <span class="text-success">В наличии ({{ medication.stock }} шт.)</span>
+                        {% else %}
+                            <span class="text-danger">Нет в наличии</span>
+                        {% endif %}
+                    </p>
+                    <p><strong>Требуется рецепт:</strong> 
+                        {% if medication.prescription_required %}
+                            <span class="text-danger">Да</span>
+                        {% else %}
+                            <span class="text-success">Нет</span>
+                        {% endif %}
+                    </p>
+                    {% if medication.stock > 0 %}
+                    <form method="post" action="{% url 'pharmacy:cart_add' pk=medication.pk %}" class="d-flex align-items-center gap-2">
+                        {% csrf_token %}
+                        <label for="qty" class="me-2">Количество</label>
+                        <input type="number" id="qty" name="quantity" class="form-control" value="1" min="1" max="{{ medication.stock }}" style="width: 120px;">
+                        <button type="submit" class="btn btn-success">
+                            <i class="fa fa-cart-plus me-1"></i> Добавить в корзину
+                        </button>
+                    </form>
+                    {% endif %}
+                </section>
+            </section>
+
+            <section class="card">
+                <section class="card-body">
+                    <h2 class="card-title h5">Инструкция по применению</h2>
+                    <p class="card-text">{{ medication.instruction|linebreaks }}</p>
+                </section>
+            </section>
+        </article>
+    </section>
+</main>
+{% endblock %} 

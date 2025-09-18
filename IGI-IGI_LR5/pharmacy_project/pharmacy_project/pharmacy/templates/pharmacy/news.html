@@ -1,0 +1,29 @@
+{% extends "pharmacy/base.html" %}
+
+{% block title %}Новости{% endblock %}
+
+{% block content %}
+<main class="container py-4">
+    <h1 class="mb-4">Новости</h1>
+    <section class="row g-4">
+        {% for article in articles %}
+        <article class="col-md-4">
+            <section class="card h-100">
+                {% if article.image %}
+                <img src="{{ article.image.url }}" class="card-img-top" alt="{{ article.title }}">
+                {% endif %}
+                <section class="card-body d-flex flex-column">
+                    <h2 class="h5 card-title">{{ article.title }}</h2>
+                    <p class="card-text">{{ article.short_content }}</p>
+                    <span class="mt-auto">
+                        <a href="{% url 'pharmacy:article_detail' slug=article.slug %}" class="btn btn-outline-primary">Читать далее</a>
+                    </span>
+                </section>
+            </section>
+        </article>
+        {% empty %}
+        <p class="text-muted">Нет новостей.</p>
+        {% endfor %}
+    </section>
+</main>
+{% endblock %}

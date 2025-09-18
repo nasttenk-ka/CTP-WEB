@@ -1,0 +1,964 @@
+INFO 2025-05-27 08:25:28,635 views 8822 123145458876416 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 08:25:28,635 views 8822 123145458876416 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 08:25:38,954 views 8822 123145458876416 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 08:25:38,954 views 8822 123145458876416 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 08:25:39,666 models 8822 123145458876416 User updated: registrator1
+INFO 2025-05-27 08:25:39,666 views 8822 123145458876416 User registrator1 logged in successfully
+INFO 2025-05-27 08:25:39,666 views 8822 123145458876416 User registrator1 logged in successfully
+INFO 2025-05-27 08:51:15,409 views 8992 123145439895552 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 08:51:15,409 views 8992 123145439895552 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 08:51:25,091 views 8992 123145439895552 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 08:51:25,091 views 8992 123145439895552 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 08:51:25,813 models 8992 123145439895552 User updated: user_katya
+INFO 2025-05-27 08:51:25,813 views 8992 123145439895552 User user_katya logged in successfully
+INFO 2025-05-27 08:51:25,813 views 8992 123145439895552 User user_katya logged in successfully
+INFO 2025-05-27 08:51:52,482 views 8992 123145439895552 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 08:51:52,482 views 8992 123145439895552 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 08:51:58,213 views 8992 123145439895552 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 08:51:58,213 views 8992 123145439895552 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 08:51:58,928 models 8992 123145439895552 User updated: user_katya
+INFO 2025-05-27 08:51:58,928 views 8992 123145439895552 User user_katya logged in successfully
+INFO 2025-05-27 08:51:58,928 views 8992 123145439895552 User user_katya logged in successfully
+INFO 2025-05-27 09:15:00,634 models 9247 123145443561472 User updated: user_katya
+INFO 2025-05-27 11:30:21,928 views 9760 123145389416448 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 11:30:21,928 views 9760 123145389416448 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 11:30:32,451 views 9760 123145389416448 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 11:30:32,451 views 9760 123145389416448 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 11:30:33,168 models 9760 123145389416448 User updated: user_katya
+INFO 2025-05-27 11:30:33,168 views 9760 123145389416448 User user_katya logged in successfully
+INFO 2025-05-27 11:30:33,168 views 9760 123145389416448 User user_katya logged in successfully
+INFO 2025-05-27 11:36:23,504 models 9846 123145434050560 Created new Review with ID: 1
+ERROR 2025-05-27 11:37:08,679 views_api 9846 123145434050560 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x10f207ed0>: Failed to resolve 'api.openweathermap.org' ([Errno 8] nodename nor servname provided, or not known)"))
+ERROR 2025-05-27 11:37:13,464 views_api 9846 123145434050560 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x10f130050>: Failed to resolve 'api.openweathermap.org' ([Errno 8] nodename nor servname provided, or not known)"))
+INFO 2025-05-27 11:37:33,734 views 9846 123145434050560 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 11:37:33,734 views 9846 123145434050560 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 11:37:39,248 views 9846 123145434050560 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 11:37:39,248 views 9846 123145434050560 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 11:37:39,960 models 9846 123145434050560 User updated: user_katya
+INFO 2025-05-27 11:37:39,960 views 9846 123145434050560 User user_katya logged in successfully
+INFO 2025-05-27 11:37:39,960 views 9846 123145434050560 User user_katya logged in successfully
+INFO 2025-05-27 11:38:27,805 views 9846 123145434050560 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 11:38:27,805 views 9846 123145434050560 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 11:38:35,340 views 9846 123145434050560 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 11:38:35,340 views 9846 123145434050560 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 11:38:36,057 models 9846 123145434050560 User updated: registrator1
+INFO 2025-05-27 11:38:36,057 views 9846 123145434050560 User registrator1 logged in successfully
+INFO 2025-05-27 11:38:36,057 views 9846 123145434050560 User registrator1 logged in successfully
+INFO 2025-05-27 12:01:27,700 views 9846 123145434050560 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 12:01:27,700 views 9846 123145434050560 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 12:01:33,853 views 9846 123145468166144 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 12:01:33,853 views 9846 123145468166144 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 12:01:34,577 models 9846 123145468166144 User updated: arina
+INFO 2025-05-27 12:01:34,577 views 9846 123145468166144 User arina logged in successfully
+INFO 2025-05-27 12:01:34,577 views 9846 123145468166144 User arina logged in successfully
+INFO 2025-05-27 12:06:12,741 views 9846 123145484955648 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 12:06:12,741 views 9846 123145484955648 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 12:06:19,441 views 9846 123145434050560 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 12:06:19,441 views 9846 123145434050560 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 12:06:20,174 models 9846 123145434050560 User updated: registrator1
+INFO 2025-05-27 12:06:20,174 views 9846 123145434050560 User registrator1 logged in successfully
+INFO 2025-05-27 12:06:20,174 views 9846 123145434050560 User registrator1 logged in successfully
+INFO 2025-05-27 12:09:51,917 views 9846 123145518534656 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 12:09:51,917 views 9846 123145518534656 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 12:09:56,151 views 9846 123145552113664 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 12:09:56,151 views 9846 123145552113664 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 12:09:56,876 models 9846 123145552113664 User updated: registrator1
+INFO 2025-05-27 12:09:56,876 views 9846 123145552113664 User registrator1 logged in successfully
+INFO 2025-05-27 12:09:56,876 views 9846 123145552113664 User registrator1 logged in successfully
+INFO 2025-05-27 12:13:49,845 models 9846 123145484955648 User updated: arina
+INFO 2025-05-27 12:16:02,748 models 9846 123145434050560 Created new CompanyHistory with ID: 1
+INFO 2025-05-27 12:41:50,767 views 9846 123145501745152 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 12:41:50,767 views 9846 123145501745152 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 12:41:57,294 views 9846 123145484955648 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 12:41:57,294 views 9846 123145484955648 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 12:41:58,017 models 9846 123145484955648 User updated: registrator1
+INFO 2025-05-27 12:41:58,017 views 9846 123145484955648 User registrator1 logged in successfully
+INFO 2025-05-27 12:41:58,017 views 9846 123145484955648 User registrator1 logged in successfully
+INFO 2025-05-27 12:55:30,687 views 10518 123145419526144 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 12:55:30,687 views 10518 123145419526144 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 12:55:36,284 views 10518 123145419526144 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 12:55:36,284 views 10518 123145419526144 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 12:55:37,000 models 10518 123145419526144 User updated: registrator1
+INFO 2025-05-27 12:55:37,000 views 10518 123145419526144 User registrator1 logged in successfully
+INFO 2025-05-27 12:55:37,000 views 10518 123145419526144 User registrator1 logged in successfully
+INFO 2025-05-27 12:56:25,649 views 10518 123145486684160 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 12:56:25,649 views 10518 123145486684160 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 12:56:34,472 views 10518 123145419526144 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 12:56:34,472 views 10518 123145419526144 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 12:56:35,182 models 10518 123145419526144 User updated: user_katya
+INFO 2025-05-27 12:56:35,182 views 10518 123145419526144 User user_katya logged in successfully
+INFO 2025-05-27 12:56:35,182 views 10518 123145419526144 User user_katya logged in successfully
+INFO 2025-05-27 12:57:30,034 views 10518 123145402200064 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 12:57:30,034 views 10518 123145402200064 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 12:57:37,217 views 10518 123145402200064 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 12:57:37,217 views 10518 123145402200064 Login attempt from IP: 127.0.0.1
+WARNING 2025-05-27 12:57:37,922 views 10518 123145402200064 Failed login attempt for username: user_liza
+WARNING 2025-05-27 12:57:37,922 views 10518 123145402200064 Failed login attempt for username: user_liza
+INFO 2025-05-27 12:57:41,004 views 10518 123145402200064 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 12:57:41,004 views 10518 123145402200064 Login attempt from IP: 127.0.0.1
+WARNING 2025-05-27 12:57:41,710 views 10518 123145402200064 Failed login attempt for username: user_liza
+WARNING 2025-05-27 12:57:41,710 views 10518 123145402200064 Failed login attempt for username: user_liza
+INFO 2025-05-27 12:58:20,374 views 10518 123145419526144 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 12:58:20,374 views 10518 123145419526144 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 12:58:21,084 models 10518 123145419526144 User updated: user_katya
+INFO 2025-05-27 12:58:21,084 views 10518 123145419526144 User user_katya logged in successfully
+INFO 2025-05-27 12:58:21,084 views 10518 123145419526144 User user_katya logged in successfully
+INFO 2025-05-27 13:17:33,395 views 10978 123145355784192 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 13:17:33,395 views 10978 123145355784192 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 13:17:36,407 views 10978 123145355784192 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 13:17:36,407 views 10978 123145355784192 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 13:17:37,123 models 10978 123145355784192 User updated: user_katya
+INFO 2025-05-27 13:17:37,123 views 10978 123145355784192 User user_katya logged in successfully
+INFO 2025-05-27 13:17:37,123 views 10978 123145355784192 User user_katya logged in successfully
+INFO 2025-05-27 13:18:15,485 models 10978 123145355784192 User updated: user_katya
+INFO 2025-05-27 13:19:03,476 models 10978 123145355784192 New order created: #5 by user_katya. Total: 0
+INFO 2025-05-27 13:19:03,476 models 10978 123145355784192 New order created: #5 by user_katya. Total: 0
+INFO 2025-05-27 13:19:03,484 models 10978 123145355784192 Order #5 updated. Status: Оформлен, Paid: False
+INFO 2025-05-27 13:19:03,484 models 10978 123145355784192 Order #5 updated. Status: Оформлен, Paid: False
+INFO 2025-05-27 13:19:07,078 models 10978 123145355784192 Stock updated for medication Нурофен (ID: 4): 80 -> 79
+INFO 2025-05-27 13:19:07,078 models 10978 123145355784192 Stock updated for medication Нурофен (ID: 4): 80 -> 79
+INFO 2025-05-27 13:19:07,081 models 10978 123145355784192 Stock updated for medication Линкас (ID: 5): 70 -> 68
+INFO 2025-05-27 13:19:07,081 models 10978 123145355784192 Stock updated for medication Линкас (ID: 5): 70 -> 68
+INFO 2025-05-27 13:19:07,083 models 10978 123145355784192 Stock updated for medication Эссенциале Форте (ID: 7): 30 -> 29
+INFO 2025-05-27 13:19:07,083 models 10978 123145355784192 Stock updated for medication Эссенциале Форте (ID: 7): 30 -> 29
+INFO 2025-05-27 13:19:07,085 models 10978 123145355784192 Order #5 updated. Status: Оформлен, Paid: True
+INFO 2025-05-27 13:19:07,085 models 10978 123145355784192 Order #5 updated. Status: Оформлен, Paid: True
+INFO 2025-05-27 13:19:07,086 models 10978 123145355784192 Order #5 marked as paid. Total amount: 57.60
+INFO 2025-05-27 13:19:07,086 models 10978 123145355784192 Order #5 marked as paid. Total amount: 57.60
+INFO 2025-05-27 13:19:07,088 models 10978 123145355784192 Sale record created for Order #5: Sale #4
+INFO 2025-05-27 13:19:07,088 models 10978 123145355784192 Sale record created for Order #5: Sale #4
+INFO 2025-05-27 13:19:18,590 views 10978 123145406689280 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 13:19:18,590 views 10978 123145406689280 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 13:19:30,235 views 10978 123145373110272 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 13:19:30,235 views 10978 123145373110272 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 13:19:30,950 models 10978 123145373110272 User updated: arina
+INFO 2025-05-27 13:19:30,950 views 10978 123145373110272 User arina logged in successfully
+INFO 2025-05-27 13:19:30,950 views 10978 123145373110272 User arina logged in successfully
+INFO 2025-05-27 13:21:44,893 views 10978 123145355784192 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 13:21:44,893 views 10978 123145355784192 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 13:21:53,456 views 10978 123145355784192 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 13:21:53,456 views 10978 123145355784192 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 13:21:54,159 models 10978 123145355784192 User updated: registrator1
+INFO 2025-05-27 13:21:54,159 views 10978 123145355784192 User registrator1 logged in successfully
+INFO 2025-05-27 13:21:54,159 views 10978 123145355784192 User registrator1 logged in successfully
+INFO 2025-05-27 13:22:51,897 views 10978 123145355784192 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 13:22:51,897 views 10978 123145355784192 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 13:23:01,038 views 10978 123145355784192 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 13:23:01,038 views 10978 123145355784192 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 13:23:01,740 models 10978 123145355784192 User updated: arina
+INFO 2025-05-27 13:23:01,740 views 10978 123145355784192 User arina logged in successfully
+INFO 2025-05-27 13:23:01,740 views 10978 123145355784192 User arina logged in successfully
+INFO 2025-05-27 13:26:02,419 models 10978 123145373110272 User updated: arina
+INFO 2025-05-27 13:28:17,350 models 10978 123145355784192 User updated: arina
+INFO 2025-05-27 13:29:18,097 models 10978 123145423478784 User updated: arina
+INFO 2025-05-27 13:29:28,498 models 10978 123145440268288 User updated: arina
+INFO 2025-05-27 13:31:16,706 views 10978 123145355784192 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 13:31:16,706 views 10978 123145355784192 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 13:31:23,592 views 10978 123145355784192 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 13:31:23,592 views 10978 123145355784192 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 13:31:24,299 models 10978 123145355784192 User updated: arina
+INFO 2025-05-27 13:31:24,300 views 10978 123145355784192 User arina logged in successfully
+INFO 2025-05-27 13:31:24,300 views 10978 123145355784192 User arina logged in successfully
+INFO 2025-05-27 13:44:51,599 views 11332 123145613291520 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 13:44:51,599 views 11332 123145613291520 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 13:44:55,418 views 11332 123145546670080 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 13:44:55,418 views 11332 123145546670080 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 13:44:56,135 models 11332 123145546670080 User updated: arina
+INFO 2025-05-27 13:44:56,135 views 11332 123145546670080 User arina logged in successfully
+INFO 2025-05-27 13:44:56,135 views 11332 123145546670080 User arina logged in successfully
+INFO 2025-05-27 13:46:22,365 models 11332 123145579712512 User updated: registrator1
+INFO 2025-05-27 13:55:59,205 models 11447 123145426911232 Updated Employee with ID: 2
+INFO 2025-05-27 13:57:45,885 models 11447 123145443700736 Updated Employee with ID: 1
+INFO 2025-05-27 13:57:55,197 models 11447 123145443700736 Updated Employee with ID: 1
+INFO 2025-05-27 13:58:11,149 models 11447 123145460490240 Updated Employee with ID: 2
+INFO 2025-05-27 14:01:25,938 views 11447 123145426911232 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 14:01:25,938 views 11447 123145426911232 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 14:01:34,281 views 11447 123145426911232 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 14:01:34,281 views 11447 123145426911232 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 14:01:34,990 models 11447 123145426911232 User updated: registrator1
+INFO 2025-05-27 14:01:34,990 views 11447 123145426911232 User registrator1 logged in successfully
+INFO 2025-05-27 14:01:34,990 views 11447 123145426911232 User registrator1 logged in successfully
+INFO 2025-05-27 14:05:27,241 views 11612 123145553518592 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 14:05:27,241 views 11612 123145553518592 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 14:05:31,266 views 11612 123145553518592 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 14:05:31,266 views 11612 123145553518592 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 14:05:31,988 models 11612 123145553518592 User updated: registrator1
+INFO 2025-05-27 14:05:31,989 views 11612 123145553518592 User registrator1 logged in successfully
+INFO 2025-05-27 14:05:31,989 views 11612 123145553518592 User registrator1 logged in successfully
+INFO 2025-05-27 14:10:41,233 views 11644 123145372098560 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 14:10:41,233 views 11644 123145372098560 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 14:10:56,070 views 11644 123145355309056 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 14:10:56,070 views 11644 123145355309056 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 14:10:56,777 models 11644 123145355309056 User updated: arina
+INFO 2025-05-27 14:10:56,777 views 11644 123145355309056 User arina logged in successfully
+INFO 2025-05-27 14:10:56,777 views 11644 123145355309056 User arina logged in successfully
+INFO 2025-05-27 14:12:39,707 models 11644 123145337982976 Created new Vacancy with ID: 1
+INFO 2025-05-27 14:27:08,595 views 11855 123145454739456 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 14:27:08,595 views 11855 123145454739456 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 14:27:10,835 views 11855 123145454739456 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 14:27:10,835 views 11855 123145454739456 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 14:27:11,544 models 11855 123145454739456 User updated: arina
+INFO 2025-05-27 14:27:11,544 views 11855 123145454739456 User arina logged in successfully
+INFO 2025-05-27 14:27:11,544 views 11855 123145454739456 User arina logged in successfully
+INFO 2025-05-27 14:31:27,311 views 11855 123145437413376 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 14:31:27,311 views 11855 123145437413376 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 14:31:39,247 views 11855 123145437413376 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 14:31:39,247 views 11855 123145437413376 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 14:31:39,963 models 11855 123145437413376 User updated: arina
+INFO 2025-05-27 14:31:39,963 views 11855 123145437413376 User arina logged in successfully
+INFO 2025-05-27 14:31:39,963 views 11855 123145437413376 User arina logged in successfully
+INFO 2025-05-27 14:33:28,996 models 11855 123145454739456 Created new Supplier with ID: 5
+INFO 2025-05-27 14:33:40,598 models 11855 123145454739456 Updated Supplier with ID: 5
+INFO 2025-05-27 14:52:56,282 views 12248 123145585774592 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 14:52:56,282 views 12248 123145585774592 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 14:53:06,014 views 12248 123145518080000 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 14:53:06,014 views 12248 123145518080000 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 14:53:06,731 models 12248 123145518080000 User updated: user_katya
+INFO 2025-05-27 14:53:06,731 views 12248 123145518080000 User user_katya logged in successfully
+INFO 2025-05-27 14:53:06,731 views 12248 123145518080000 User user_katya logged in successfully
+INFO 2025-05-27 14:53:27,529 views 12248 123145518080000 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 14:53:27,529 views 12248 123145518080000 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 14:53:35,003 views 12248 123145552195584 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 14:53:35,003 views 12248 123145552195584 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 14:53:35,716 models 12248 123145552195584 User updated: arina
+INFO 2025-05-27 14:53:35,717 views 12248 123145552195584 User arina logged in successfully
+INFO 2025-05-27 14:53:35,717 views 12248 123145552195584 User arina logged in successfully
+INFO 2025-05-27 14:55:56,337 models 12248 123145534869504 Created new Vacancy with ID: 2
+INFO 2025-05-27 14:56:53,027 models 12248 123145568985088 Created new Vacancy with ID: 3
+INFO 2025-05-27 14:58:02,377 models 12248 123145568985088 User updated: user_liza
+INFO 2025-05-27 14:58:39,372 views 12248 123145518080000 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 14:58:39,372 views 12248 123145518080000 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 14:58:53,412 views 12248 123145518080000 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 14:58:53,412 views 12248 123145518080000 Login attempt from IP: 127.0.0.1
+WARNING 2025-05-27 14:58:54,120 views 12248 123145518080000 Failed login attempt for username: user_liza
+WARNING 2025-05-27 14:58:54,120 views 12248 123145518080000 Failed login attempt for username: user_liza
+INFO 2025-05-27 15:00:52,233 views 12248 123145518080000 Registration attempt from IP: 127.0.0.1
+INFO 2025-05-27 15:00:52,233 views 12248 123145518080000 Registration attempt from IP: 127.0.0.1
+INFO 2025-05-27 15:00:52,237 models 12248 123145518080000 New user created: user_diana (Type: Customer)
+INFO 2025-05-27 15:00:52,238 views 12248 123145518080000 User registered successfully: user_diana
+INFO 2025-05-27 15:00:52,238 views 12248 123145518080000 User registered successfully: user_diana
+INFO 2025-05-27 15:00:52,242 models 12248 123145518080000 User updated: user_diana
+INFO 2025-05-27 15:01:11,178 models 12248 123145552195584 User updated: user_diana
+INFO 2025-05-27 15:01:33,419 models 12248 123145518080000 New order created: #6 by user_diana. Total: 0
+INFO 2025-05-27 15:01:33,419 models 12248 123145518080000 New order created: #6 by user_diana. Total: 0
+INFO 2025-05-27 15:01:33,428 models 12248 123145518080000 Order #6 updated. Status: Оформлен, Paid: False
+INFO 2025-05-27 15:01:33,428 models 12248 123145518080000 Order #6 updated. Status: Оформлен, Paid: False
+INFO 2025-05-27 15:01:35,158 models 12248 123145552195584 Stock updated for medication Парацетамол (ID: 1): 150 -> 149
+INFO 2025-05-27 15:01:35,158 models 12248 123145552195584 Stock updated for medication Парацетамол (ID: 1): 150 -> 149
+INFO 2025-05-27 15:01:35,162 models 12248 123145552195584 Stock updated for medication Амоксиклав (ID: 2): 50 -> 49
+INFO 2025-05-27 15:01:35,162 models 12248 123145552195584 Stock updated for medication Амоксиклав (ID: 2): 50 -> 49
+INFO 2025-05-27 15:01:35,165 models 12248 123145552195584 Stock updated for medication Витамин С (ID: 3): 117 -> 116
+INFO 2025-05-27 15:01:35,165 models 12248 123145552195584 Stock updated for medication Витамин С (ID: 3): 117 -> 116
+INFO 2025-05-27 15:01:35,168 models 12248 123145552195584 Stock updated for medication Валерьяна (ID: 8): 100 -> 99
+INFO 2025-05-27 15:01:35,168 models 12248 123145552195584 Stock updated for medication Валерьяна (ID: 8): 100 -> 99
+INFO 2025-05-27 15:01:35,170 models 12248 123145552195584 Order #6 updated. Status: Оформлен, Paid: True
+INFO 2025-05-27 15:01:35,170 models 12248 123145552195584 Order #6 updated. Status: Оформлен, Paid: True
+INFO 2025-05-27 15:01:35,171 models 12248 123145552195584 Order #6 marked as paid. Total amount: 28.72
+INFO 2025-05-27 15:01:35,171 models 12248 123145552195584 Order #6 marked as paid. Total amount: 28.72
+INFO 2025-05-27 15:01:35,173 models 12248 123145552195584 Sale record created for Order #6: Sale #5
+INFO 2025-05-27 15:01:35,173 models 12248 123145552195584 Sale record created for Order #6: Sale #5
+INFO 2025-05-27 15:03:13,957 views 12248 123145552195584 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 15:03:13,957 views 12248 123145552195584 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 15:03:20,146 views 12248 123145552195584 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 15:03:20,146 views 12248 123145552195584 Login attempt from IP: 127.0.0.1
+WARNING 2025-05-27 15:03:20,864 views 12248 123145552195584 Failed login attempt for username: user_liza
+WARNING 2025-05-27 15:03:20,864 views 12248 123145552195584 Failed login attempt for username: user_liza
+INFO 2025-05-27 15:03:43,064 views 12248 123145552195584 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 15:03:43,064 views 12248 123145552195584 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 15:03:43,780 models 12248 123145552195584 User updated: arina
+INFO 2025-05-27 15:03:43,780 views 12248 123145552195584 User arina logged in successfully
+INFO 2025-05-27 15:03:43,780 views 12248 123145552195584 User arina logged in successfully
+INFO 2025-05-27 15:04:12,006 views 12248 123145518080000 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 15:04:12,006 views 12248 123145518080000 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 15:04:20,158 views 12248 123145518080000 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 15:04:20,158 views 12248 123145518080000 Login attempt from IP: 127.0.0.1
+WARNING 2025-05-27 15:04:20,866 views 12248 123145518080000 Failed login attempt for username: user_diana
+WARNING 2025-05-27 15:04:20,866 views 12248 123145518080000 Failed login attempt for username: user_diana
+INFO 2025-05-27 15:04:31,932 views 12248 123145518080000 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 15:04:31,932 views 12248 123145518080000 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 15:04:32,646 models 12248 123145518080000 User updated: arina
+INFO 2025-05-27 15:04:32,647 views 12248 123145518080000 User arina logged in successfully
+INFO 2025-05-27 15:04:32,647 views 12248 123145518080000 User arina logged in successfully
+INFO 2025-05-27 15:04:56,548 models 12248 123145518080000 User updated: user_diana
+INFO 2025-05-27 15:05:44,727 models 12248 123145518080000 Updated Review with ID: 1
+INFO 2025-05-27 15:06:01,359 views 12248 123145518080000 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 15:06:01,359 views 12248 123145518080000 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 15:06:11,450 views 12248 123145518080000 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 15:06:11,450 views 12248 123145518080000 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 15:06:12,165 models 12248 123145518080000 User updated: user_katya
+INFO 2025-05-27 15:06:12,166 views 12248 123145518080000 User user_katya logged in successfully
+INFO 2025-05-27 15:06:12,166 views 12248 123145518080000 User user_katya logged in successfully
+INFO 2025-05-27 15:20:47,950 models 12248 123145585774592 New order created: #7 by user_katya. Total: 0
+INFO 2025-05-27 15:20:47,950 models 12248 123145585774592 New order created: #7 by user_katya. Total: 0
+INFO 2025-05-27 15:20:47,955 models 12248 123145585774592 Order #7 updated. Status: Оформлен, Paid: False
+INFO 2025-05-27 15:20:47,955 models 12248 123145585774592 Order #7 updated. Status: Оформлен, Paid: False
+INFO 2025-05-27 15:20:54,869 models 12248 123145552195584 Stock updated for medication АкваМарис (ID: 6): 75 -> 72
+INFO 2025-05-27 15:20:54,869 models 12248 123145552195584 Stock updated for medication АкваМарис (ID: 6): 75 -> 72
+INFO 2025-05-27 15:20:54,872 models 12248 123145552195584 Stock updated for medication Валерьяна (ID: 8): 99 -> 98
+INFO 2025-05-27 15:20:54,872 models 12248 123145552195584 Stock updated for medication Валерьяна (ID: 8): 99 -> 98
+INFO 2025-05-27 15:20:54,874 models 12248 123145552195584 Order #7 updated. Status: Оформлен, Paid: True
+INFO 2025-05-27 15:20:54,874 models 12248 123145552195584 Order #7 updated. Status: Оформлен, Paid: True
+INFO 2025-05-27 15:20:54,874 models 12248 123145552195584 Order #7 marked as paid. Total amount: 29.61
+INFO 2025-05-27 15:20:54,874 models 12248 123145552195584 Order #7 marked as paid. Total amount: 29.61
+INFO 2025-05-27 15:20:54,875 models 12248 123145552195584 Sale record created for Order #7: Sale #6
+INFO 2025-05-27 15:20:54,875 models 12248 123145552195584 Sale record created for Order #7: Sale #6
+INFO 2025-05-27 15:41:59,077 models 13305 123145352478720 Created new Review with ID: 2
+INFO 2025-05-27 15:42:07,489 models 13305 123145352478720 Updated Review with ID: 2
+INFO 2025-05-27 15:42:56,577 views 13305 123145403383808 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 15:42:56,577 views 13305 123145403383808 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 15:43:02,980 views 13305 123145420173312 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 15:43:02,980 views 13305 123145420173312 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 15:43:03,694 models 13305 123145420173312 User updated: arina
+INFO 2025-05-27 15:43:03,694 views 13305 123145420173312 User arina logged in successfully
+INFO 2025-05-27 15:43:03,694 views 13305 123145420173312 User arina logged in successfully
+INFO 2025-05-27 15:43:36,575 models 13305 123145369804800 Deleted Review with ID: 2
+INFO 2025-05-27 15:43:57,832 views 13305 123145403383808 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 15:43:57,832 views 13305 123145403383808 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 15:44:07,788 views 13305 123145420173312 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 15:44:07,788 views 13305 123145420173312 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 15:44:08,501 models 13305 123145420173312 User updated: user_katya
+INFO 2025-05-27 15:44:08,501 views 13305 123145420173312 User user_katya logged in successfully
+INFO 2025-05-27 15:44:08,501 views 13305 123145420173312 User user_katya logged in successfully
+INFO 2025-05-27 15:44:20,646 models 13305 123145369804800 Created new Review with ID: 3
+INFO 2025-05-27 15:44:36,465 views 13305 123145386594304 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 15:44:36,465 views 13305 123145386594304 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 15:44:44,265 views 13305 123145369804800 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 15:44:44,265 views 13305 123145369804800 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 15:44:44,982 models 13305 123145369804800 User updated: arina
+INFO 2025-05-27 15:44:44,982 views 13305 123145369804800 User arina logged in successfully
+INFO 2025-05-27 15:44:44,982 views 13305 123145369804800 User arina logged in successfully
+INFO 2025-05-27 15:44:56,414 models 13305 123145369804800 Deleted Review with ID: 3
+INFO 2025-05-27 15:45:11,614 views 13305 123145369804800 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 15:45:11,614 views 13305 123145369804800 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 15:45:20,736 views 13305 123145420173312 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 15:45:20,736 views 13305 123145420173312 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 15:45:21,453 models 13305 123145420173312 User updated: user_katya
+INFO 2025-05-27 15:45:21,453 views 13305 123145420173312 User user_katya logged in successfully
+INFO 2025-05-27 15:45:21,453 views 13305 123145420173312 User user_katya logged in successfully
+INFO 2025-05-27 15:50:39,259 models 13305 123145352478720 Created new Review with ID: 4
+INFO 2025-05-27 15:50:50,512 models 13305 123145352478720 Updated Review with ID: 4
+INFO 2025-05-27 15:51:00,565 views 13305 123145352478720 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 15:51:00,565 views 13305 123145352478720 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 15:51:06,804 views 13305 123145352478720 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 15:51:06,804 views 13305 123145352478720 Login attempt from IP: 127.0.0.1
+INFO 2025-05-27 15:51:07,520 models 13305 123145352478720 User updated: arina
+INFO 2025-05-27 15:51:07,520 views 13305 123145352478720 User arina logged in successfully
+INFO 2025-05-27 15:51:07,520 views 13305 123145352478720 User arina logged in successfully
+INFO 2025-05-27 15:52:05,110 models 13305 123145352478720 Updated Supplier with ID: 1
+INFO 2025-05-27 15:52:10,877 models 13305 123145352478720 Updated Supplier with ID: 1
+INFO 2025-06-05 01:48:09,953 views 32704 27388 Login attempt from IP: 127.0.0.1
+INFO 2025-06-05 01:48:09,953 views 32704 27388 Login attempt from IP: 127.0.0.1
+INFO 2025-06-06 12:40:30,867 views 37884 2268 Login attempt from IP: 127.0.0.1
+INFO 2025-06-06 12:40:30,867 views 37884 2268 Login attempt from IP: 127.0.0.1
+INFO 2025-06-06 12:49:58,449 views 22616 17476 Registration attempt from IP: 127.0.0.1
+INFO 2025-06-06 12:49:58,449 views 22616 17476 Registration attempt from IP: 127.0.0.1
+INFO 2025-06-06 12:49:58,514 models 22616 17476 New user created: nastya (Type: Customer)
+INFO 2025-06-06 12:49:58,514 views 22616 17476 User registered successfully: nastya
+INFO 2025-06-06 12:49:58,514 views 22616 17476 User registered successfully: nastya
+INFO 2025-06-06 12:49:58,522 models 22616 17476 User updated: nastya
+INFO 2025-06-06 12:51:20,738 models 22616 34464 Created new Review with ID: 1
+INFO 2025-06-06 12:51:31,877 views 22616 34464 Login attempt from IP: 127.0.0.1
+INFO 2025-06-06 12:51:31,877 views 22616 34464 Login attempt from IP: 127.0.0.1
+INFO 2025-06-06 12:53:16,777 views 22616 34464 Registration attempt from IP: 127.0.0.1
+INFO 2025-06-06 12:53:16,777 views 22616 34464 Registration attempt from IP: 127.0.0.1
+INFO 2025-06-06 12:53:16,793 models 22616 34464 New user created: empl (Type: Employee)
+INFO 2025-06-06 12:53:16,793 views 22616 34464 User registered successfully: empl
+INFO 2025-06-06 12:53:16,793 views 22616 34464 User registered successfully: empl
+INFO 2025-06-06 12:53:16,804 models 22616 34464 User updated: empl
+INFO 2025-06-06 13:03:33,948 views 22616 11608 Login attempt from IP: 127.0.0.1
+INFO 2025-06-06 13:03:33,948 views 22616 11608 Login attempt from IP: 127.0.0.1
+INFO 2025-06-06 13:03:39,328 views 22616 8488 Login attempt from IP: 127.0.0.1
+INFO 2025-06-06 13:03:39,328 views 22616 8488 Login attempt from IP: 127.0.0.1
+WARNING 2025-06-06 13:03:40,102 views 22616 8488 Failed login attempt for username: empl
+WARNING 2025-06-06 13:03:40,102 views 22616 8488 Failed login attempt for username: empl
+INFO 2025-06-06 13:03:49,090 views 22616 30692 Login attempt from IP: 127.0.0.1
+INFO 2025-06-06 13:03:49,090 views 22616 30692 Login attempt from IP: 127.0.0.1
+WARNING 2025-06-06 13:03:49,768 views 22616 30692 Failed login attempt for username: empl
+WARNING 2025-06-06 13:03:49,768 views 22616 30692 Failed login attempt for username: empl
+INFO 2025-06-06 13:03:52,222 views 22616 35640 Login attempt from IP: 127.0.0.1
+INFO 2025-06-06 13:03:52,222 views 22616 35640 Login attempt from IP: 127.0.0.1
+WARNING 2025-06-06 13:03:52,982 views 22616 35640 Failed login attempt for username: empl
+WARNING 2025-06-06 13:03:52,982 views 22616 35640 Failed login attempt for username: empl
+INFO 2025-06-06 13:05:01,925 views 22616 15904 Registration attempt from IP: 127.0.0.1
+INFO 2025-06-06 13:05:01,925 views 22616 15904 Registration attempt from IP: 127.0.0.1
+WARNING 2025-06-06 13:05:01,953 views 22616 15904 Invalid registration form submitted. Errors: <ul class="errorlist"><li>username<ul class="errorlist" id="id_username_error"><li>A user with that username already exists.</li></ul></li></ul>
+WARNING 2025-06-06 13:05:01,953 views 22616 15904 Invalid registration form submitted. Errors: <ul class="errorlist"><li>username<ul class="errorlist" id="id_username_error"><li>A user with that username already exists.</li></ul></li></ul>
+INFO 2025-06-06 13:05:22,652 views 22616 35208 Registration attempt from IP: 127.0.0.1
+INFO 2025-06-06 13:05:22,652 views 22616 35208 Registration attempt from IP: 127.0.0.1
+INFO 2025-06-06 13:05:22,667 models 22616 35208 New user created: emplweds (Type: Employee)
+INFO 2025-06-06 13:05:22,667 views 22616 35208 User registered successfully: emplweds
+INFO 2025-06-06 13:05:22,667 views 22616 35208 User registered successfully: emplweds
+INFO 2025-06-06 13:05:22,678 models 22616 35208 User updated: emplweds
+INFO 2025-06-06 13:05:29,983 views 22616 32652 Login attempt from IP: 127.0.0.1
+INFO 2025-06-06 13:05:29,983 views 22616 32652 Login attempt from IP: 127.0.0.1
+INFO 2025-06-06 13:05:34,927 views 22616 37804 Login attempt from IP: 127.0.0.1
+INFO 2025-06-06 13:05:34,927 views 22616 37804 Login attempt from IP: 127.0.0.1
+WARNING 2025-06-06 13:05:35,615 views 22616 37804 Failed login attempt for username: emplweds
+WARNING 2025-06-06 13:05:35,615 views 22616 37804 Failed login attempt for username: emplweds
+INFO 2025-06-06 13:05:38,651 views 22616 37508 Login attempt from IP: 127.0.0.1
+INFO 2025-06-06 13:05:38,651 views 22616 37508 Login attempt from IP: 127.0.0.1
+INFO 2025-06-06 13:05:41,667 views 22616 6356 Login attempt from IP: 127.0.0.1
+INFO 2025-06-06 13:05:41,667 views 22616 6356 Login attempt from IP: 127.0.0.1
+WARNING 2025-06-06 13:05:42,315 views 22616 6356 Failed login attempt for username: emplweds
+WARNING 2025-06-06 13:05:42,315 views 22616 6356 Failed login attempt for username: emplweds
+INFO 2025-06-06 13:06:07,566 views 22616 31468 Login attempt from IP: 127.0.0.1
+INFO 2025-06-06 13:06:07,566 views 22616 31468 Login attempt from IP: 127.0.0.1
+WARNING 2025-06-06 13:06:08,224 views 22616 31468 Failed login attempt for username: emplweds
+WARNING 2025-06-06 13:06:08,224 views 22616 31468 Failed login attempt for username: emplweds
+INFO 2025-06-06 13:06:13,745 views 22616 5228 Login attempt from IP: 127.0.0.1
+INFO 2025-06-06 13:06:13,745 views 22616 5228 Login attempt from IP: 127.0.0.1
+WARNING 2025-06-06 13:06:14,440 views 22616 5228 Failed login attempt for username: emplweds
+WARNING 2025-06-06 13:06:14,440 views 22616 5228 Failed login attempt for username: emplweds
+INFO 2025-06-06 13:06:28,444 views 22616 12492 Login attempt from IP: 127.0.0.1
+INFO 2025-06-06 13:06:28,444 views 22616 12492 Login attempt from IP: 127.0.0.1
+ERROR 2025-06-06 14:10:12,447 views_api 22616 3004 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x0000016C01711F90>, 'Connection to api.openweathermap.org timed out. (connect timeout=None)'))
+ERROR 2025-06-06 14:10:12,448 views_api 22616 26180 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x0000016C01713390>, 'Connection to api.openweathermap.org timed out. (connect timeout=None)'))
+ERROR 2025-06-06 14:10:17,236 views_api 22616 32908 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x0000016C017125D0>, 'Connection to api.openweathermap.org timed out. (connect timeout=None)'))
+INFO 2025-06-06 14:22:00,372 models 3076 22340 New user created: ushlepok (Type: )
+INFO 2025-06-06 14:22:16,469 models 22616 14536 User updated: ushlepok
+INFO 2025-06-06 14:30:19,893 models 22616 30848 Created new Department with ID: 1
+INFO 2025-06-06 14:31:15,622 models 22616 30848 Created new Supplier with ID: 1
+INFO 2025-06-06 15:49:38,123 models 22616 34696 Created new Supplier with ID: 2
+INFO 2025-06-06 15:52:12,442 models 22616 34696 Created new Department with ID: 2
+INFO 2025-06-06 15:54:46,779 models 22616 34696 Created new Department with ID: 3
+INFO 2025-06-06 15:56:49,034 models 22616 33704 Created new Supplier with ID: 3
+INFO 2025-06-06 16:16:15,212 models 22616 26180 Created new Employee with ID: 1
+INFO 2025-06-06 16:18:41,100 models 22616 25948 Created new Employee with ID: 2
+INFO 2025-06-06 16:21:05,241 models 22616 6296 Created new Employee with ID: 3
+INFO 2025-06-06 16:21:16,539 models 22616 24704 Updated Employee with ID: 3
+INFO 2025-06-06 16:38:42,927 models 22616 27736 Created new Department with ID: 4
+INFO 2025-06-06 16:39:56,398 models 22616 35232 Created new Supplier with ID: 4
+INFO 2025-06-06 16:51:44,234 views 22616 13976 Registration attempt from IP: 127.0.0.1
+INFO 2025-06-06 16:51:44,234 views 22616 13976 Registration attempt from IP: 127.0.0.1
+WARNING 2025-06-06 16:51:44,277 views 22616 13976 Invalid registration form submitted. Errors: <ul class="errorlist"><li>username<ul class="errorlist" id="id_username_error"><li>A user with that username already exists.</li></ul></li></ul>
+WARNING 2025-06-06 16:51:44,277 views 22616 13976 Invalid registration form submitted. Errors: <ul class="errorlist"><li>username<ul class="errorlist" id="id_username_error"><li>A user with that username already exists.</li></ul></li></ul>
+INFO 2025-06-06 16:52:00,853 views 22616 6580 Registration attempt from IP: 127.0.0.1
+INFO 2025-06-06 16:52:00,853 views 22616 6580 Registration attempt from IP: 127.0.0.1
+INFO 2025-06-06 16:52:00,881 models 22616 6580 New user created: ASYA (Type: Customer)
+INFO 2025-06-06 16:52:00,882 views 22616 6580 User registered successfully: ASYA
+INFO 2025-06-06 16:52:00,882 views 22616 6580 User registered successfully: ASYA
+INFO 2025-06-06 16:52:00,902 models 22616 6580 User updated: ASYA
+INFO 2025-06-06 16:52:43,931 views 22616 33300 Login attempt from IP: 127.0.0.1
+INFO 2025-06-06 16:52:43,931 views 22616 33300 Login attempt from IP: 127.0.0.1
+INFO 2025-06-06 16:52:48,640 views 22616 33136 Login attempt from IP: 127.0.0.1
+INFO 2025-06-06 16:52:48,640 views 22616 33136 Login attempt from IP: 127.0.0.1
+INFO 2025-06-06 16:52:50,528 models 22616 33136 User updated: ushlepok
+INFO 2025-06-06 16:52:50,529 views 22616 33136 User ushlepok logged in successfully
+INFO 2025-06-06 16:52:50,529 views 22616 33136 User ushlepok logged in successfully
+INFO 2025-06-06 16:53:02,820 views 22616 33336 Login attempt from IP: 127.0.0.1
+INFO 2025-06-06 16:53:02,820 views 22616 33336 Login attempt from IP: 127.0.0.1
+INFO 2025-06-06 16:55:41,151 views 22616 36680 Registration attempt from IP: 127.0.0.1
+INFO 2025-06-06 16:55:41,151 views 22616 36680 Registration attempt from IP: 127.0.0.1
+WARNING 2025-06-06 16:55:41,157 views 22616 36680 Invalid registration form submitted. Errors: <ul class="errorlist"><li>email<ul class="errorlist" id="id_email_error"><li>Enter a valid email address.</li></ul></li></ul>
+WARNING 2025-06-06 16:55:41,157 views 22616 36680 Invalid registration form submitted. Errors: <ul class="errorlist"><li>email<ul class="errorlist" id="id_email_error"><li>Enter a valid email address.</li></ul></li></ul>
+INFO 2025-06-06 16:56:04,992 views 22616 16496 Registration attempt from IP: 127.0.0.1
+INFO 2025-06-06 16:56:04,992 views 22616 16496 Registration attempt from IP: 127.0.0.1
+WARNING 2025-06-06 16:56:05,003 views 22616 16496 Invalid registration form submitted. Errors: <ul class="errorlist"><li>email<ul class="errorlist" id="id_email_error"><li>Enter a valid email address.</li></ul></li></ul>
+WARNING 2025-06-06 16:56:05,003 views 22616 16496 Invalid registration form submitted. Errors: <ul class="errorlist"><li>email<ul class="errorlist" id="id_email_error"><li>Enter a valid email address.</li></ul></li></ul>
+INFO 2025-06-06 16:56:33,930 views 22616 31860 Registration attempt from IP: 127.0.0.1
+INFO 2025-06-06 16:56:33,930 views 22616 31860 Registration attempt from IP: 127.0.0.1
+INFO 2025-06-06 16:56:33,950 models 22616 31860 New user created: Asyasya (Type: Employee)
+INFO 2025-06-06 16:56:33,950 views 22616 31860 User registered successfully: Asyasya
+INFO 2025-06-06 16:56:33,950 views 22616 31860 User registered successfully: Asyasya
+INFO 2025-06-06 16:56:33,968 models 22616 31860 User updated: Asyasya
+INFO 2025-06-06 17:20:39,146 views 22616 22420 Login attempt from IP: 127.0.0.1
+INFO 2025-06-06 17:20:39,146 views 22616 22420 Login attempt from IP: 127.0.0.1
+INFO 2025-06-06 17:20:45,055 views 22616 2204 Login attempt from IP: 127.0.0.1
+INFO 2025-06-06 17:20:45,055 views 22616 2204 Login attempt from IP: 127.0.0.1
+INFO 2025-06-06 17:20:45,762 models 22616 2204 User updated: ushlepok
+INFO 2025-06-06 17:20:45,762 views 22616 2204 User ushlepok logged in successfully
+INFO 2025-06-06 17:20:45,762 views 22616 2204 User ushlepok logged in successfully
+INFO 2025-06-06 17:42:28,523 views 22616 32860 Login attempt from IP: 127.0.0.1
+INFO 2025-06-06 17:42:28,523 views 22616 32860 Login attempt from IP: 127.0.0.1
+INFO 2025-06-06 17:42:53,653 views 22616 34240 Login attempt from IP: 127.0.0.1
+INFO 2025-06-06 17:42:53,653 views 22616 34240 Login attempt from IP: 127.0.0.1
+INFO 2025-06-06 17:42:54,185 models 22616 34240 User updated: ushlepok
+INFO 2025-06-06 17:42:54,185 views 22616 34240 User ushlepok logged in successfully
+INFO 2025-06-06 17:42:54,185 views 22616 34240 User ushlepok logged in successfully
+INFO 2025-06-06 17:45:54,334 models 22616 23988 Created new Vacancy with ID: 1
+INFO 2025-06-06 17:49:04,597 models 22616 18392 Deleted Supplier with ID: 1
+INFO 2025-06-06 17:50:30,907 models 22616 18392 Created new PromoCode with ID: 1
+INFO 2025-06-06 17:52:04,575 models 22616 5776 User updated: ushlepok
+INFO 2025-06-06 17:53:10,616 models 22616 34948 Created new PromoCode with ID: 2
+INFO 2025-06-06 17:54:31,146 models 22616 34944 Created new PromoCode with ID: 3
+INFO 2025-06-06 17:54:38,692 models 22616 34944 Updated PromoCode with ID: 3
+INFO 2025-06-06 17:54:46,995 models 22616 34944 Updated PromoCode with ID: 2
+INFO 2025-06-06 17:54:55,823 models 22616 34944 Updated PromoCode with ID: 1
+INFO 2025-06-06 18:01:09,848 views 22616 37704 Registration attempt from IP: 127.0.0.1
+INFO 2025-06-06 18:01:09,848 views 22616 37704 Registration attempt from IP: 127.0.0.1
+INFO 2025-06-06 18:01:09,858 models 22616 37704 New user created: qwertyui (Type: Employee)
+INFO 2025-06-06 18:01:09,858 views 22616 37704 User registered successfully: qwertyui
+INFO 2025-06-06 18:01:09,858 views 22616 37704 User registered successfully: qwertyui
+INFO 2025-06-06 18:01:09,869 models 22616 37704 User updated: qwertyui
+INFO 2025-06-06 18:17:52,776 models 22616 14272 Updated Supplier with ID: 2
+INFO 2025-06-06 18:18:39,616 models 22616 25256 Updated Supplier with ID: 2
+INFO 2025-06-06 18:19:21,824 models 22616 34100 Created new Supplier with ID: 5
+INFO 2025-06-06 18:19:38,119 models 22616 31800 Updated Supplier with ID: 5
+INFO 2025-09-05 16:09:33,808 views 1564 8384 Login attempt from IP: 127.0.0.1
+INFO 2025-09-05 16:09:33,808 views 1564 8384 Login attempt from IP: 127.0.0.1
+INFO 2025-09-05 16:09:39,476 views 1564 3664 Login attempt from IP: 127.0.0.1
+INFO 2025-09-05 16:09:39,476 views 1564 3664 Login attempt from IP: 127.0.0.1
+INFO 2025-09-05 16:10:45,184 views 1564 10916 Login attempt from IP: 127.0.0.1
+INFO 2025-09-05 16:10:45,184 views 1564 10916 Login attempt from IP: 127.0.0.1
+INFO 2025-09-05 16:10:50,447 views 1564 10912 Login attempt from IP: 127.0.0.1
+INFO 2025-09-05 16:10:50,447 views 1564 10912 Login attempt from IP: 127.0.0.1
+WARNING 2025-09-05 16:10:52,578 views 1564 10912 Failed login attempt for username: empl
+WARNING 2025-09-05 16:10:52,578 views 1564 10912 Failed login attempt for username: empl
+INFO 2025-09-05 16:11:02,944 views 1564 1356 Login attempt from IP: 127.0.0.1
+INFO 2025-09-05 16:11:02,944 views 1564 1356 Login attempt from IP: 127.0.0.1
+INFO 2025-09-05 16:11:04,946 models 1564 1356 User updated: ushlepok
+INFO 2025-09-05 16:11:04,948 views 1564 1356 User ushlepok logged in successfully
+INFO 2025-09-05 16:11:04,948 views 1564 1356 User ushlepok logged in successfully
+ERROR 2025-09-05 16:38:09,452 views_api 1564 11364 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002EBF5D84690>: Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+ERROR 2025-09-05 16:41:19,069 views_api 1564 11252 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002EBFF9A8B90>: Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+ERROR 2025-09-05 16:47:57,096 views_api 1564 9056 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002EBFF9A87D0>: Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+ERROR 2025-09-05 17:32:06,058 views_api 1564 7792 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002EBF5D84690>: Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+ERROR 2025-09-06 06:48:29,186 views_api 1564 24732 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002EBFF7C6E90>: Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+ERROR 2025-09-06 17:57:12,742 views_api 1564 15020 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002EBFF9A9E50>: Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+ERROR 2025-09-06 19:56:02,380 views_api 1564 25996 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002EBFF9A8550>: Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+ERROR 2025-09-07 13:03:49,857 views_api 1564 3308 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002EBFF9AAE90>: Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+ERROR 2025-09-08 21:40:04,100 views_api 1564 4304 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002EBF5D84690>: Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+ERROR 2025-09-09 03:16:47,004 views_api 1564 16764 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002EBFF7C4690>: Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+ERROR 2025-09-09 08:47:26,392 views_api 1564 19164 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002EBFF9A8410>: Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+ERROR 2025-09-09 16:50:08,209 views_api 1564 11608 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002EBFF9AB250>: Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+ERROR 2025-09-11 09:56:58,255 views_api 1564 27592 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002EBFF9A8A50>: Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+INFO 2025-09-15 12:59:46,123 views 23896 27732 Login attempt from IP: 127.0.0.1
+INFO 2025-09-15 12:59:46,123 views 23896 27732 Login attempt from IP: 127.0.0.1
+INFO 2025-09-15 12:59:54,030 views 23896 24628 Login attempt from IP: 127.0.0.1
+INFO 2025-09-15 12:59:54,030 views 23896 24628 Login attempt from IP: 127.0.0.1
+WARNING 2025-09-15 12:59:55,189 views 23896 24628 Failed login attempt for username: ASYA
+WARNING 2025-09-15 12:59:55,189 views 23896 24628 Failed login attempt for username: ASYA
+INFO 2025-09-15 13:00:02,894 views 23896 14292 Login attempt from IP: 127.0.0.1
+INFO 2025-09-15 13:00:02,894 views 23896 14292 Login attempt from IP: 127.0.0.1
+INFO 2025-09-15 13:00:04,028 models 23896 14292 User updated: ushlepok
+INFO 2025-09-15 13:00:04,029 views 23896 14292 User ushlepok logged in successfully
+INFO 2025-09-15 13:00:04,029 views 23896 14292 User ushlepok logged in successfully
+INFO 2025-09-15 13:00:09,078 views 23896 21096 Login attempt from IP: 127.0.0.1
+INFO 2025-09-15 13:00:09,078 views 23896 21096 Login attempt from IP: 127.0.0.1
+INFO 2025-09-15 13:00:13,946 views 23896 22304 Login attempt from IP: 127.0.0.1
+INFO 2025-09-15 13:00:13,946 views 23896 22304 Login attempt from IP: 127.0.0.1
+INFO 2025-09-15 13:00:14,908 models 23896 22304 User updated: ushlepok
+INFO 2025-09-15 13:00:14,908 views 23896 22304 User ushlepok logged in successfully
+INFO 2025-09-15 13:00:14,908 views 23896 22304 User ushlepok logged in successfully
+INFO 2025-09-15 13:03:12,043 views 23896 19544 Login attempt from IP: 127.0.0.1
+INFO 2025-09-15 13:03:12,043 views 23896 19544 Login attempt from IP: 127.0.0.1
+INFO 2025-09-15 13:03:16,769 views 23896 22300 Login attempt from IP: 127.0.0.1
+INFO 2025-09-15 13:03:16,769 views 23896 22300 Login attempt from IP: 127.0.0.1
+WARNING 2025-09-15 13:03:17,608 views 23896 22300 Failed login attempt for username: empl
+WARNING 2025-09-15 13:03:17,608 views 23896 22300 Failed login attempt for username: empl
+INFO 2025-09-15 13:03:23,917 views 23896 7968 Login attempt from IP: 127.0.0.1
+INFO 2025-09-15 13:03:23,917 views 23896 7968 Login attempt from IP: 127.0.0.1
+INFO 2025-09-15 13:28:15,052 models 5944 27640 Created new Partner with ID: 1
+INFO 2025-09-15 13:37:40,342 models 5944 13072 Created new CompanyInfo with ID: 1
+INFO 2025-09-15 14:13:08,765 views 5944 25304 Login attempt from IP: 127.0.0.1
+INFO 2025-09-15 14:13:08,765 views 5944 25304 Login attempt from IP: 127.0.0.1
+INFO 2025-09-15 14:13:14,642 views 5944 18380 Login attempt from IP: 127.0.0.1
+INFO 2025-09-15 14:13:14,642 views 5944 18380 Login attempt from IP: 127.0.0.1
+INFO 2025-09-15 14:13:16,384 models 5944 18380 User updated: ushlepok
+INFO 2025-09-15 14:13:16,385 views 5944 18380 User ushlepok logged in successfully
+INFO 2025-09-15 14:13:16,385 views 5944 18380 User ushlepok logged in successfully
+INFO 2025-09-15 15:28:13,576 views 5944 22384 Login attempt from IP: 127.0.0.1
+INFO 2025-09-15 15:28:13,576 views 5944 22384 Login attempt from IP: 127.0.0.1
+INFO 2025-09-15 15:28:19,058 views 5944 20168 Login attempt from IP: 127.0.0.1
+INFO 2025-09-15 15:28:19,058 views 5944 20168 Login attempt from IP: 127.0.0.1
+WARNING 2025-09-15 15:28:20,227 views 5944 20168 Failed login attempt for username: qwertyui
+WARNING 2025-09-15 15:28:20,227 views 5944 20168 Failed login attempt for username: qwertyui
+INFO 2025-09-15 15:28:24,320 views 5944 30564 Login attempt from IP: 127.0.0.1
+INFO 2025-09-15 15:28:24,320 views 5944 30564 Login attempt from IP: 127.0.0.1
+INFO 2025-09-15 15:30:03,407 models 5944 19972 Updated Partner with ID: 1
+ERROR 2025-09-15 15:50:58,922 views_api 5944 22316 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000016F663D2E90>: Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+ERROR 2025-09-15 15:55:59,964 views_api 5944 2876 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000016F663D3750>: Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+INFO 2025-09-15 15:58:48,517 models 5944 12028 User updated: ushlepok
+INFO 2025-09-15 16:03:17,272 models 5944 21420 Created new Article with ID: 1
+INFO 2025-09-15 16:03:50,121 models 5944 15700 Updated Article with ID: 1
+INFO 2025-09-15 16:06:04,402 models 5944 27464 Created new CompanyRequisite with ID: 1
+INFO 2025-09-15 16:11:40,376 models 5944 30424 Created new CompanyHistory with ID: 1
+INFO 2025-09-15 16:14:19,225 models 5944 28636 Updated CompanyHistory with ID: 1
+INFO 2025-09-15 16:15:51,084 models 5944 19996 Updated CompanyHistory with ID: 1
+INFO 2025-09-15 16:17:01,936 models 5944 12056 Updated CompanyHistory with ID: 1
+INFO 2025-09-15 16:19:46,088 views 5944 18664 Login attempt from IP: 127.0.0.1
+INFO 2025-09-15 16:19:46,088 views 5944 18664 Login attempt from IP: 127.0.0.1
+INFO 2025-09-15 16:24:33,583 models 5944 4948 New user created: admin (Type: )
+INFO 2025-09-15 16:24:53,531 views 5944 25464 Login attempt from IP: 127.0.0.1
+INFO 2025-09-15 16:24:53,531 views 5944 25464 Login attempt from IP: 127.0.0.1
+INFO 2025-09-15 16:24:57,052 views 5944 26280 Login attempt from IP: 127.0.0.1
+INFO 2025-09-15 16:24:57,052 views 5944 26280 Login attempt from IP: 127.0.0.1
+INFO 2025-09-15 16:24:59,265 models 5944 26280 User updated: admin
+INFO 2025-09-15 16:24:59,267 views 5944 26280 User admin logged in successfully
+INFO 2025-09-15 16:24:59,267 views 5944 26280 User admin logged in successfully
+INFO 2025-09-15 16:25:16,448 models 5944 10144 User updated: ushlepok
+ERROR 2025-09-15 17:24:50,231 views_api 5944 14808 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000016F664820D0>: Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+INFO 2025-09-15 17:33:37,990 views 5944 29132 Login attempt from IP: 127.0.0.1
+INFO 2025-09-15 17:33:37,990 views 5944 29132 Login attempt from IP: 127.0.0.1
+INFO 2025-09-15 17:33:43,899 views 5944 26392 Login attempt from IP: 127.0.0.1
+INFO 2025-09-15 17:33:43,899 views 5944 26392 Login attempt from IP: 127.0.0.1
+INFO 2025-09-15 17:33:45,746 models 5944 26392 User updated: ushlepok
+INFO 2025-09-15 17:33:45,747 views 5944 26392 User ushlepok logged in successfully
+INFO 2025-09-15 17:33:45,747 views 5944 26392 User ushlepok logged in successfully
+INFO 2025-09-15 17:34:00,668 views 5944 19724 Login attempt from IP: 127.0.0.1
+INFO 2025-09-15 17:34:00,668 views 5944 19724 Login attempt from IP: 127.0.0.1
+INFO 2025-09-15 17:34:05,312 views 5944 26048 Login attempt from IP: 127.0.0.1
+INFO 2025-09-15 17:34:05,312 views 5944 26048 Login attempt from IP: 127.0.0.1
+INFO 2025-09-15 17:34:07,167 models 5944 26048 User updated: ushlepok
+INFO 2025-09-15 17:34:07,168 views 5944 26048 User ushlepok logged in successfully
+INFO 2025-09-15 17:34:07,168 views 5944 26048 User ushlepok logged in successfully
+INFO 2025-09-15 17:41:09,967 models 5944 29668 Created new FAQ with ID: 1
+INFO 2025-09-15 17:51:23,902 models 5944 27552 Created new FAQ with ID: 2
+ERROR 2025-09-15 19:44:49,697 views_api 5944 22512 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000016F663D3250>: Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+ERROR 2025-09-16 01:02:58,177 views_api 5944 15324 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000016F663D2E90>: Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+ERROR 2025-09-16 18:15:40,989 views_api 5944 28128 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000016F663D2E90>: Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+ERROR 2025-09-16 19:19:19,585 views_api 5944 24732 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000016F663D3110>: Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+ERROR 2025-09-16 19:37:04,256 views_api 5944 25172 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000016F663D3110>: Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+ERROR 2025-09-16 19:42:04,873 views_api 5944 11652 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000016F663D2490>: Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+ERROR 2025-09-16 19:44:17,014 views_api 5944 8312 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000016F663D2710>: Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+INFO 2025-09-16 19:44:18,535 views 5944 8312 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 19:44:18,535 views 5944 8312 Login attempt from IP: 127.0.0.1
+ERROR 2025-09-16 19:44:18,677 views_api 5944 14476 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000016F663D3250>: Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+INFO 2025-09-16 19:44:23,545 views 5944 14476 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 19:44:23,545 views 5944 14476 Login attempt from IP: 127.0.0.1
+WARNING 2025-09-16 19:44:24,546 views 5944 14476 Failed login attempt for username: ASYA
+WARNING 2025-09-16 19:44:24,546 views 5944 14476 Failed login attempt for username: ASYA
+ERROR 2025-09-16 19:44:24,596 views_api 5944 19916 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000016F663D3890>: Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+INFO 2025-09-16 19:44:28,474 views 5944 19916 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 19:44:28,474 views 5944 19916 Login attempt from IP: 127.0.0.1
+ERROR 2025-09-16 19:44:28,559 views_api 5944 17468 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000016F66480CD0>: Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+INFO 2025-09-16 19:44:29,914 views 5944 17468 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 19:44:29,914 views 5944 17468 Login attempt from IP: 127.0.0.1
+ERROR 2025-09-16 19:44:29,977 views_api 5944 7364 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000016F663D3ED0>: Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+INFO 2025-09-16 19:44:30,703 views 5944 7364 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 19:44:30,703 views 5944 7364 Login attempt from IP: 127.0.0.1
+ERROR 2025-09-16 19:44:30,799 views_api 5944 7840 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000016F663D2490>: Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+ERROR 2025-09-16 19:44:32,381 views_api 5944 12020 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000016F663D3750>: Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+INFO 2025-09-16 19:45:03,897 views 5944 29876 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 19:45:03,897 views 5944 29876 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 19:45:08,301 views 5944 16224 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 19:45:08,301 views 5944 16224 Login attempt from IP: 127.0.0.1
+WARNING 2025-09-16 19:45:09,135 views 5944 16224 Failed login attempt for username: ASYA
+WARNING 2025-09-16 19:45:09,135 views 5944 16224 Failed login attempt for username: ASYA
+INFO 2025-09-16 19:45:10,108 views 5944 8552 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 19:45:10,108 views 5944 8552 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 19:45:11,304 views 5944 12124 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 19:45:11,304 views 5944 12124 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 19:45:12,139 views 5944 7876 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 19:45:12,139 views 5944 7876 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 19:45:14,455 views 5944 6364 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 19:45:14,455 views 5944 6364 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 19:46:02,907 views 5944 30448 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 19:46:02,907 views 5944 30448 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 19:46:12,571 views 5944 31740 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 19:46:12,571 views 5944 31740 Login attempt from IP: 127.0.0.1
+WARNING 2025-09-16 19:46:13,577 views 5944 31740 Failed login attempt for username: Asyasya
+WARNING 2025-09-16 19:46:13,577 views 5944 31740 Failed login attempt for username: Asyasya
+INFO 2025-09-16 19:46:16,385 views 5944 25452 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 19:46:16,385 views 5944 25452 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 19:46:18,049 views 5944 21240 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 19:46:18,049 views 5944 21240 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 19:47:34,049 views 5944 8912 Registration attempt from IP: 127.0.0.1
+INFO 2025-09-16 19:47:34,049 views 5944 8912 Registration attempt from IP: 127.0.0.1
+INFO 2025-09-16 19:47:34,137 models 5944 8912 New user created: nasttenka (Type: Customer)
+INFO 2025-09-16 19:47:34,139 views 5944 8912 User registered successfully: nasttenka
+INFO 2025-09-16 19:47:34,139 views 5944 8912 User registered successfully: nasttenka
+INFO 2025-09-16 19:47:34,160 models 5944 8912 User updated: nasttenka
+INFO 2025-09-16 19:48:15,533 models 5944 19916 New order created: #1 by nasttenka. Total: 57.17
+INFO 2025-09-16 19:48:15,533 models 5944 19916 New order created: #1 by nasttenka. Total: 57.17
+INFO 2025-09-16 19:48:15,588 models 5944 19916 Stock updated for medication Bioderma Sensibio Defensive (ID: 2): 150 -> 149
+INFO 2025-09-16 19:48:15,588 models 5944 19916 Stock updated for medication Bioderma Sensibio Defensive (ID: 2): 150 -> 149
+INFO 2025-09-16 19:48:15,618 models 5944 19916 Order #1 updated. Status: ��������, Paid: True
+INFO 2025-09-16 19:48:15,618 models 5944 19916 Order #1 updated. Status: ��������, Paid: True
+INFO 2025-09-16 19:48:15,621 models 5944 19916 Order #1 marked as paid. Total amount: 57.17
+INFO 2025-09-16 19:48:15,621 models 5944 19916 Order #1 marked as paid. Total amount: 57.17
+INFO 2025-09-16 19:48:15,639 models 5944 19916 Sale record created for Order #1: Sale #1
+INFO 2025-09-16 19:48:15,639 models 5944 19916 Sale record created for Order #1: Sale #1
+INFO 2025-09-16 19:53:04,971 models 5944 3180 Created new Review with ID: 2
+INFO 2025-09-16 20:06:37,417 models 5944 31220 User updated: ushlepok
+INFO 2025-09-16 20:10:59,662 models 5944 30464 Created new Department with ID: 5
+INFO 2025-09-16 20:11:17,967 models 5944 30464 Updated Department with ID: 5
+INFO 2025-09-16 20:30:31,489 models 2024 18188 Created new Supplier with ID: 6
+INFO 2025-09-16 20:38:33,547 views 2024 23472 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 20:38:33,547 views 2024 23472 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 20:38:42,392 views 2024 23340 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 20:38:42,392 views 2024 23340 Login attempt from IP: 127.0.0.1
+WARNING 2025-09-16 20:38:42,867 views 2024 23340 Failed login attempt for username: nasttenka
+WARNING 2025-09-16 20:38:42,867 views 2024 23340 Failed login attempt for username: nasttenka
+INFO 2025-09-16 20:38:49,807 views 2024 2292 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 20:38:49,807 views 2024 2292 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 20:38:51,801 views 2024 9280 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 20:38:51,801 views 2024 9280 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 20:38:59,715 views 2024 13112 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 20:38:59,715 views 2024 13112 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 20:39:41,590 models 2024 13112 User updated: ushlepok
+INFO 2025-09-16 20:41:36,970 views 2024 13112 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 20:41:36,970 views 2024 13112 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 20:41:42,872 views 2024 29224 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 20:41:42,872 views 2024 29224 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 20:41:49,359 views 2024 30460 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 20:41:49,359 views 2024 30460 Login attempt from IP: 127.0.0.1
+WARNING 2025-09-16 20:41:49,789 views 2024 30460 Failed login attempt for username: empl
+WARNING 2025-09-16 20:41:49,789 views 2024 30460 Failed login attempt for username: empl
+INFO 2025-09-16 20:41:56,656 views 2024 23324 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 20:41:56,656 views 2024 23324 Login attempt from IP: 127.0.0.1
+WARNING 2025-09-16 20:41:57,081 views 2024 23324 Failed login attempt for username: ushlepok
+WARNING 2025-09-16 20:41:57,081 views 2024 23324 Failed login attempt for username: ushlepok
+INFO 2025-09-16 20:43:48,515 views 2024 30516 Registration attempt from IP: 127.0.0.1
+INFO 2025-09-16 20:43:48,515 views 2024 30516 Registration attempt from IP: 127.0.0.1
+WARNING 2025-09-16 20:43:48,543 views 2024 30516 Invalid registration form submitted. Errors: <ul class="errorlist"><li>username<ul class="errorlist" id="id_username_error"><li>A user with that username already exists.</li></ul></li></ul>
+WARNING 2025-09-16 20:43:48,543 views 2024 30516 Invalid registration form submitted. Errors: <ul class="errorlist"><li>username<ul class="errorlist" id="id_username_error"><li>A user with that username already exists.</li></ul></li></ul>
+INFO 2025-09-16 20:44:09,040 views 2024 6132 Registration attempt from IP: 127.0.0.1
+INFO 2025-09-16 20:44:09,040 views 2024 6132 Registration attempt from IP: 127.0.0.1
+INFO 2025-09-16 20:44:09,055 models 2024 6132 New user created: nastyaa (Type: Employee)
+INFO 2025-09-16 20:44:09,056 views 2024 6132 User registered successfully: nastyaa
+INFO 2025-09-16 20:44:09,056 views 2024 6132 User registered successfully: nastyaa
+INFO 2025-09-16 20:44:09,069 models 2024 6132 User updated: nastyaa
+INFO 2025-09-16 20:44:38,505 views 2024 14228 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 20:44:38,505 views 2024 14228 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 20:44:42,443 views 2024 16220 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 20:44:42,443 views 2024 16220 Login attempt from IP: 127.0.0.1
+WARNING 2025-09-16 20:44:42,865 views 2024 16220 Failed login attempt for username: ushlepok
+WARNING 2025-09-16 20:44:42,865 views 2024 16220 Failed login attempt for username: ushlepok
+INFO 2025-09-16 20:44:48,859 views 2024 31408 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 20:44:48,859 views 2024 31408 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 20:44:58,629 views 2024 22816 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 20:44:58,629 views 2024 22816 Login attempt from IP: 127.0.0.1
+WARNING 2025-09-16 20:44:59,056 views 2024 22816 Failed login attempt for username: nasttenka
+WARNING 2025-09-16 20:44:59,056 views 2024 22816 Failed login attempt for username: nasttenka
+INFO 2025-09-16 20:46:37,000 views 2024 15840 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 20:46:37,000 views 2024 15840 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 20:46:43,491 views 2024 2064 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 20:46:43,491 views 2024 2064 Login attempt from IP: 127.0.0.1
+WARNING 2025-09-16 20:46:43,927 views 2024 2064 Failed login attempt for username: admin
+WARNING 2025-09-16 20:46:43,927 views 2024 2064 Failed login attempt for username: admin
+INFO 2025-09-16 20:46:51,219 views 2024 29008 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 20:46:51,219 views 2024 29008 Login attempt from IP: 127.0.0.1
+WARNING 2025-09-16 20:46:51,639 views 2024 29008 Failed login attempt for username: nastyaa
+WARNING 2025-09-16 20:46:51,639 views 2024 29008 Failed login attempt for username: nastyaa
+INFO 2025-09-16 20:46:56,203 views 2024 24784 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 20:46:56,203 views 2024 24784 Login attempt from IP: 127.0.0.1
+WARNING 2025-09-16 20:46:56,632 views 2024 24784 Failed login attempt for username: Asyasya
+WARNING 2025-09-16 20:46:56,632 views 2024 24784 Failed login attempt for username: Asyasya
+INFO 2025-09-16 20:47:01,855 views 2024 22684 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 20:47:01,855 views 2024 22684 Login attempt from IP: 127.0.0.1
+WARNING 2025-09-16 20:47:02,302 views 2024 22684 Failed login attempt for username: nastyaa
+WARNING 2025-09-16 20:47:02,302 views 2024 22684 Failed login attempt for username: nastyaa
+INFO 2025-09-16 20:47:07,935 views 2024 9768 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 20:47:07,935 views 2024 9768 Login attempt from IP: 127.0.0.1
+WARNING 2025-09-16 20:47:08,387 views 2024 9768 Failed login attempt for username: ASYA
+WARNING 2025-09-16 20:47:08,387 views 2024 9768 Failed login attempt for username: ASYA
+INFO 2025-09-16 20:47:32,814 views 2024 31156 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 20:47:32,814 views 2024 31156 Login attempt from IP: 127.0.0.1
+WARNING 2025-09-16 20:47:33,259 views 2024 31156 Failed login attempt for username: ushlepok
+WARNING 2025-09-16 20:47:33,259 views 2024 31156 Failed login attempt for username: ushlepok
+INFO 2025-09-16 21:02:25,531 models 20672 29352 New user created: admin (Type: Employee)
+INFO 2025-09-16 21:02:25,881 models 20672 29352 New user created: demo (Type: Customer)
+INFO 2025-09-16 21:34:34,889 views 20672 26772 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 21:34:34,889 views 20672 26772 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 21:34:42,184 views 20672 18104 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 21:34:42,184 views 20672 18104 Login attempt from IP: 127.0.0.1
+WARNING 2025-09-16 21:34:42,606 views 20672 18104 Failed login attempt for username: ushlepok
+WARNING 2025-09-16 21:34:42,606 views 20672 18104 Failed login attempt for username: ushlepok
+INFO 2025-09-16 21:34:45,454 views 20672 21848 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 21:34:45,454 views 20672 21848 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 21:34:51,833 views 20672 9632 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 21:34:51,833 views 20672 9632 Login attempt from IP: 127.0.0.1
+WARNING 2025-09-16 21:34:52,247 views 20672 9632 Failed login attempt for username: admin
+WARNING 2025-09-16 21:34:52,247 views 20672 9632 Failed login attempt for username: admin
+INFO 2025-09-16 21:34:55,165 views 20672 27424 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 21:34:55,165 views 20672 27424 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 21:35:57,643 views 20672 19816 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 21:35:57,643 views 20672 19816 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 21:36:03,343 views 20672 11956 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 21:36:03,343 views 20672 11956 Login attempt from IP: 127.0.0.1
+WARNING 2025-09-16 21:36:03,785 views 20672 11956 Failed login attempt for username: nastyaa
+WARNING 2025-09-16 21:36:03,785 views 20672 11956 Failed login attempt for username: nastyaa
+INFO 2025-09-16 21:45:49,535 views 20672 30160 Registration attempt from IP: 127.0.0.1
+INFO 2025-09-16 21:45:49,535 views 20672 30160 Registration attempt from IP: 127.0.0.1
+INFO 2025-09-16 21:45:49,600 models 20672 30160 New user created: nasttttenka (Type: Customer)
+INFO 2025-09-16 21:45:49,602 views 20672 30160 User registered successfully: nasttttenka
+INFO 2025-09-16 21:45:49,602 views 20672 30160 User registered successfully: nasttttenka
+INFO 2025-09-16 21:45:49,619 models 20672 30160 User updated: nasttttenka
+INFO 2025-09-16 21:46:17,864 views 20672 18532 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 21:46:17,864 views 20672 18532 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 21:46:26,745 views 20672 9368 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 21:46:26,745 views 20672 9368 Login attempt from IP: 127.0.0.1
+WARNING 2025-09-16 21:46:27,275 views 20672 9368 Failed login attempt for username: nasttttenka
+WARNING 2025-09-16 21:46:27,275 views 20672 9368 Failed login attempt for username: nasttttenka
+INFO 2025-09-16 21:47:24,921 views 20672 20628 Registration attempt from IP: 127.0.0.1
+INFO 2025-09-16 21:47:24,921 views 20672 20628 Registration attempt from IP: 127.0.0.1
+INFO 2025-09-16 21:47:24,940 models 20672 20628 New user created: uuu (Type: Employee)
+INFO 2025-09-16 21:47:24,941 views 20672 20628 User registered successfully: uuu
+INFO 2025-09-16 21:47:24,941 views 20672 20628 User registered successfully: uuu
+INFO 2025-09-16 21:47:24,960 models 20672 20628 User updated: uuu
+INFO 2025-09-16 21:48:16,308 views 20672 27036 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 21:48:16,308 views 20672 27036 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 21:48:21,522 views 20672 11904 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 21:48:21,522 views 20672 11904 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 21:48:27,422 views 20672 26044 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 21:48:27,422 views 20672 26044 Login attempt from IP: 127.0.0.1
+WARNING 2025-09-16 21:48:27,981 views 20672 26044 Failed login attempt for username: ushlepok
+WARNING 2025-09-16 21:48:27,981 views 20672 26044 Failed login attempt for username: ushlepok
+INFO 2025-09-16 21:48:31,209 views 20672 3904 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 21:48:31,209 views 20672 3904 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 21:48:36,644 views 20672 28836 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 21:48:36,644 views 20672 28836 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 21:48:42,125 views 20672 23928 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 21:48:42,125 views 20672 23928 Login attempt from IP: 127.0.0.1
+WARNING 2025-09-16 21:48:42,644 views 20672 23928 Failed login attempt for username: Asyasya
+WARNING 2025-09-16 21:48:42,644 views 20672 23928 Failed login attempt for username: Asyasya
+INFO 2025-09-16 21:49:58,707 views 20672 25236 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 21:49:58,707 views 20672 25236 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 22:25:20,063 views 20672 25396 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 22:25:20,063 views 20672 25396 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 22:25:21,777 views 20672 22652 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 22:25:21,777 views 20672 22652 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 22:26:11,338 views 20672 15996 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 22:26:11,338 views 20672 15996 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 22:26:14,496 views 20672 30620 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 22:26:14,496 views 20672 30620 Login attempt from IP: 127.0.0.1
+WARNING 2025-09-16 22:26:15,045 views 20672 30620 Failed login attempt for username: admin
+WARNING 2025-09-16 22:26:15,045 views 20672 30620 Failed login attempt for username: admin
+INFO 2025-09-16 22:27:30,316 views 20672 27496 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 22:27:30,316 views 20672 27496 Login attempt from IP: 127.0.0.1
+WARNING 2025-09-16 22:27:30,892 views 20672 27496 Failed login attempt for username: admin
+WARNING 2025-09-16 22:27:30,892 views 20672 27496 Failed login attempt for username: admin
+INFO 2025-09-16 22:27:56,114 views 20672 28052 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 22:27:56,114 views 20672 28052 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 22:27:56,761 models 20672 28052 User updated: admin
+INFO 2025-09-16 22:27:56,762 views 20672 28052 User admin logged in successfully
+INFO 2025-09-16 22:27:56,762 views 20672 28052 User admin logged in successfully
+INFO 2025-09-16 22:28:35,897 views 20672 24644 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 22:28:35,897 views 20672 24644 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 22:28:54,691 views 20672 24040 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 22:28:54,691 views 20672 24040 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 22:28:55,347 models 20672 24040 User updated: demo
+INFO 2025-09-16 22:28:55,348 views 20672 24040 User demo logged in successfully
+INFO 2025-09-16 22:28:55,348 views 20672 24040 User demo logged in successfully
+INFO 2025-09-16 22:30:10,494 models 20672 23556 New order created: #2 by demo. Total: 75.81
+INFO 2025-09-16 22:30:10,494 models 20672 23556 New order created: #2 by demo. Total: 75.81
+INFO 2025-09-16 22:30:10,524 models 20672 23556 Stock updated for medication Bioderma Sensibio Defensive (ID: 2): 149 -> 148
+INFO 2025-09-16 22:30:10,524 models 20672 23556 Stock updated for medication Bioderma Sensibio Defensive (ID: 2): 149 -> 148
+INFO 2025-09-16 22:30:10,537 models 20672 23556 Stock updated for medication ������������ (ID: 3): 72 -> 71
+INFO 2025-09-16 22:30:10,537 models 20672 23556 Stock updated for medication ������������ (ID: 3): 72 -> 71
+INFO 2025-09-16 22:30:10,546 models 20672 23556 Order #2 updated. Status: ��������, Paid: True
+INFO 2025-09-16 22:30:10,546 models 20672 23556 Order #2 updated. Status: ��������, Paid: True
+INFO 2025-09-16 22:30:10,547 models 20672 23556 Order #2 marked as paid. Total amount: 75.81
+INFO 2025-09-16 22:30:10,547 models 20672 23556 Order #2 marked as paid. Total amount: 75.81
+INFO 2025-09-16 22:30:10,557 models 20672 23556 Sale record created for Order #2: Sale #2
+INFO 2025-09-16 22:30:10,557 models 20672 23556 Sale record created for Order #2: Sale #2
+INFO 2025-09-16 22:30:18,021 views 20672 24440 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 22:30:18,021 views 20672 24440 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 22:30:22,518 views 20672 13112 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 22:30:22,518 views 20672 13112 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 22:30:23,139 models 20672 13112 User updated: admin
+INFO 2025-09-16 22:30:23,139 views 20672 13112 User admin logged in successfully
+INFO 2025-09-16 22:30:23,139 views 20672 13112 User admin logged in successfully
+INFO 2025-09-16 22:35:32,921 views 20672 30200 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 22:35:32,921 views 20672 30200 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 22:35:42,432 views 20672 16456 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 22:35:42,432 views 20672 16456 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 22:35:43,109 models 20672 16456 User updated: demo
+INFO 2025-09-16 22:35:43,109 views 20672 16456 User demo logged in successfully
+INFO 2025-09-16 22:35:43,109 views 20672 16456 User demo logged in successfully
+INFO 2025-09-16 22:41:02,253 models 20672 24708 New order created: #3 by demo. Total: 565868.04
+INFO 2025-09-16 22:41:02,253 models 20672 24708 New order created: #3 by demo. Total: 565868.04
+ERROR 2025-09-16 22:41:02,270 models 20672 24708 Error processing payment for Order #3: CHECK constraint failed: stock
+ERROR 2025-09-16 22:41:02,270 models 20672 24708 Error processing payment for Order #3: CHECK constraint failed: stock
+INFO 2025-09-16 22:41:19,940 models 20672 24172 New order created: #4 by demo. Total: 565868.04
+INFO 2025-09-16 22:41:19,940 models 20672 24172 New order created: #4 by demo. Total: 565868.04
+ERROR 2025-09-16 22:41:19,953 models 20672 24172 Error processing payment for Order #4: CHECK constraint failed: stock
+ERROR 2025-09-16 22:41:19,953 models 20672 24172 Error processing payment for Order #4: CHECK constraint failed: stock
+INFO 2025-09-16 22:41:32,052 models 20672 24172 New order created: #5 by demo. Total: 565868.04
+INFO 2025-09-16 22:41:32,052 models 20672 24172 New order created: #5 by demo. Total: 565868.04
+ERROR 2025-09-16 22:41:32,065 models 20672 24172 Error processing payment for Order #5: CHECK constraint failed: stock
+ERROR 2025-09-16 22:41:32,065 models 20672 24172 Error processing payment for Order #5: CHECK constraint failed: stock
+INFO 2025-09-16 22:41:53,594 models 20672 24172 New order created: #6 by demo. Total: 565868.04
+INFO 2025-09-16 22:41:53,594 models 20672 24172 New order created: #6 by demo. Total: 565868.04
+ERROR 2025-09-16 22:41:53,607 models 20672 24172 Error processing payment for Order #6: CHECK constraint failed: stock
+ERROR 2025-09-16 22:41:53,607 models 20672 24172 Error processing payment for Order #6: CHECK constraint failed: stock
+INFO 2025-09-16 22:50:25,619 models 20672 6924 Created new Review with ID: 3
+INFO 2025-09-16 22:50:49,086 models 20672 26420 Updated Review with ID: 3
+INFO 2025-09-16 22:51:02,557 models 20672 27788 Updated Review with ID: 3
+INFO 2025-09-16 22:51:10,583 models 20672 29256 Updated Review with ID: 3
+INFO 2025-09-16 22:51:16,809 models 20672 29868 Updated Review with ID: 3
+INFO 2025-09-16 22:56:42,812 models 20672 27492 User updated: demo
+INFO 2025-09-16 22:57:08,001 models 20672 16204 User updated: demo
+INFO 2025-09-16 22:57:27,276 models 20672 24320 User updated: demo
+INFO 2025-09-16 22:58:42,906 models 20672 19924 User updated: demo
+INFO 2025-09-16 22:59:45,009 views 20672 30728 Registration attempt from IP: 127.0.0.1
+INFO 2025-09-16 22:59:45,009 views 20672 30728 Registration attempt from IP: 127.0.0.1
+WARNING 2025-09-16 22:59:45,027 views 20672 30728 Invalid registration form submitted. Errors: <ul class="errorlist"><li>username<ul class="errorlist" id="id_username_error"><li>This field is required.</li></ul></li><li>first_name<ul class="errorlist" id="id_first_name_error"><li>This field is required.</li></ul></li><li>last_name<ul class="errorlist" id="id_last_name_error"><li>This field is required.</li></ul></li><li>email<ul class="errorlist" id="id_email_error"><li>This field is required.</li></ul></li><li>user_type<ul class="errorlist" id="id_user_type_error"><li>This field is required.</li></ul></li><li>date_of_birth<ul class="errorlist" id="id_date_of_birth_error"><li>This field is required.</li></ul></li></ul>
+WARNING 2025-09-16 22:59:45,027 views 20672 30728 Invalid registration form submitted. Errors: <ul class="errorlist"><li>username<ul class="errorlist" id="id_username_error"><li>This field is required.</li></ul></li><li>first_name<ul class="errorlist" id="id_first_name_error"><li>This field is required.</li></ul></li><li>last_name<ul class="errorlist" id="id_last_name_error"><li>This field is required.</li></ul></li><li>email<ul class="errorlist" id="id_email_error"><li>This field is required.</li></ul></li><li>user_type<ul class="errorlist" id="id_user_type_error"><li>This field is required.</li></ul></li><li>date_of_birth<ul class="errorlist" id="id_date_of_birth_error"><li>This field is required.</li></ul></li></ul>
+INFO 2025-09-16 22:59:53,540 views 20672 15136 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 22:59:53,540 views 20672 15136 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 22:59:58,067 views 20672 29828 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 22:59:58,067 views 20672 29828 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 23:00:04,106 views 20672 15848 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 23:00:04,106 views 20672 15848 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 23:00:04,690 models 20672 15848 User updated: admin
+INFO 2025-09-16 23:00:04,690 views 20672 15848 User admin logged in successfully
+INFO 2025-09-16 23:00:04,690 views 20672 15848 User admin logged in successfully
+INFO 2025-09-16 23:02:53,975 models 20672 30320 Updated Vacancy with ID: 1
+INFO 2025-09-16 23:03:38,339 views 20672 8932 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 23:03:38,339 views 20672 8932 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 23:03:54,899 views 20672 29356 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 23:03:54,899 views 20672 29356 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 23:04:02,807 views 20672 28328 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 23:04:02,807 views 20672 28328 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 23:04:03,340 models 20672 28328 User updated: demo
+INFO 2025-09-16 23:04:03,341 views 20672 28328 User demo logged in successfully
+INFO 2025-09-16 23:04:03,341 views 20672 28328 User demo logged in successfully
+INFO 2025-09-16 23:05:42,304 models 20672 8544 User updated: admin
+INFO 2025-09-16 23:05:54,650 models 20672 8544 Updated PromoCode with ID: 1
+INFO 2025-09-16 23:27:56,332 views 31688 6384 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 23:27:56,332 views 31688 6384 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 23:28:00,233 views 31688 14476 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 23:28:00,233 views 31688 14476 Login attempt from IP: 127.0.0.1
+INFO 2025-09-16 23:28:00,838 models 31688 14476 User updated: demo
+INFO 2025-09-16 23:28:00,838 views 31688 14476 User demo logged in successfully
+INFO 2025-09-16 23:28:00,838 views 31688 14476 User demo logged in successfully
+INFO 2025-09-16 23:29:18,774 models 31688 6376 New order created: #7 by demo. Total: 7191.986
+INFO 2025-09-16 23:29:18,774 models 31688 6376 New order created: #7 by demo. Total: 7191.986
+INFO 2025-09-16 23:29:18,795 models 31688 6376 Stock updated for medication Bioderma Sensibio Defensive (ID: 2): 148 -> 0
+INFO 2025-09-16 23:29:18,795 models 31688 6376 Stock updated for medication Bioderma Sensibio Defensive (ID: 2): 148 -> 0
+INFO 2025-09-16 23:29:18,803 models 31688 6376 Order #7 updated. Status: ��������, Paid: True
+INFO 2025-09-16 23:29:18,803 models 31688 6376 Order #7 updated. Status: ��������, Paid: True
+INFO 2025-09-16 23:29:18,804 models 31688 6376 Order #7 marked as paid. Total amount: 7191.986
+INFO 2025-09-16 23:29:18,804 models 31688 6376 Order #7 marked as paid. Total amount: 7191.986
+INFO 2025-09-16 23:29:18,812 models 31688 6376 Sale record created for Order #7: Sale #3
+INFO 2025-09-16 23:29:18,812 models 31688 6376 Sale record created for Order #7: Sale #3
+INFO 2025-09-16 23:29:38,317 models 31688 28912 User updated: admin
+ERROR 2025-09-17 05:13:00,169 views_api 31688 4084 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000020CDC034550>: Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+ERROR 2025-09-17 09:16:45,329 views_api 31688 31532 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000020CF3A6E850>: Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+INFO 2025-09-17 11:26:14,945 views 31688 17760 Login attempt from IP: 127.0.0.1
+INFO 2025-09-17 11:26:14,945 views 31688 17760 Login attempt from IP: 127.0.0.1
+INFO 2025-09-17 11:26:18,842 views 31688 24840 Login attempt from IP: 127.0.0.1
+INFO 2025-09-17 11:26:18,842 views 31688 24840 Login attempt from IP: 127.0.0.1
+INFO 2025-09-17 11:26:19,304 models 31688 24840 User updated: demo
+INFO 2025-09-17 11:26:19,304 views 31688 24840 User demo logged in successfully
+INFO 2025-09-17 11:26:19,304 views 31688 24840 User demo logged in successfully
+INFO 2025-09-17 11:26:36,516 models 31688 7216 User updated: demo
+INFO 2025-09-17 11:28:36,277 models 31688 28404 Updated Review with ID: 3
+ERROR 2025-09-17 11:55:57,907 views_api 31688 16532 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000020CF3A6EFD0>: Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+ERROR 2025-09-17 14:57:57,946 views_api 31688 27620 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000020CD9EB4550>: Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+INFO 2025-09-17 15:51:30,223 models 31688 30220 New order created: #8 by demo. Total: 23462.568
+INFO 2025-09-17 15:51:30,223 models 31688 30220 New order created: #8 by demo. Total: 23462.568
+INFO 2025-09-17 15:51:30,248 models 31688 30220 Stock updated for medication Bioderma Sensibio Defensive (ID: 2): 456 -> 0
+INFO 2025-09-17 15:51:30,248 models 31688 30220 Stock updated for medication Bioderma Sensibio Defensive (ID: 2): 456 -> 0
+INFO 2025-09-17 15:51:30,259 models 31688 30220 Order #8 updated. Status: ��������, Paid: True
+INFO 2025-09-17 15:51:30,259 models 31688 30220 Order #8 updated. Status: ��������, Paid: True
+INFO 2025-09-17 15:51:30,260 models 31688 30220 Order #8 marked as paid. Total amount: 23462.568
+INFO 2025-09-17 15:51:30,260 models 31688 30220 Order #8 marked as paid. Total amount: 23462.568
+INFO 2025-09-17 15:51:30,270 models 31688 30220 Sale record created for Order #8: Sale #4
+INFO 2025-09-17 15:51:30,270 models 31688 30220 Sale record created for Order #8: Sale #4
+INFO 2025-09-17 15:52:05,544 models 31688 14092 User updated: admin
+INFO 2025-09-17 15:52:56,619 views 31688 11064 Login attempt from IP: 127.0.0.1
+INFO 2025-09-17 15:52:56,619 views 31688 11064 Login attempt from IP: 127.0.0.1
+INFO 2025-09-17 15:53:02,018 views 31688 18040 Login attempt from IP: 127.0.0.1
+INFO 2025-09-17 15:53:02,018 views 31688 18040 Login attempt from IP: 127.0.0.1
+INFO 2025-09-17 15:53:02,627 models 31688 18040 User updated: demo
+INFO 2025-09-17 15:53:02,628 views 31688 18040 User demo logged in successfully
+INFO 2025-09-17 15:53:02,628 views 31688 18040 User demo logged in successfully
+ERROR 2025-09-17 16:34:45,567 views_api 31688 25816 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000020CDC034550>: Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+ERROR 2025-09-17 17:13:51,155 views_api 31688 12892 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000020CDC034550>: Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+ERROR 2025-09-17 19:02:51,915 views_api 31688 17088 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000020CD9EB4550>: Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+ERROR 2025-09-17 19:09:00,269 views_api 31688 15996 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000020CF3A6E850>: Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+ERROR 2025-09-18 10:32:35,319 views_api 31688 29652 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000020CD9EB4550>: Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))
+ERROR 2025-09-18 11:15:45,391 views_api 31688 27576 Error getting weather: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?q=Minsk%2CBY&units=metric&lang=ru&appid=2b1119fdbcea84ad7218db53787eaa4b (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000020CD9EB4550>: Failed to resolve 'api.openweathermap.org' ([Errno 11001] getaddrinfo failed)"))

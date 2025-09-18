@@ -1,0 +1,61 @@
+{% extends "pharmacy/base.html" %}
+{% block title %}Корзина{% endblock %}
+{% block content %}
+<main class="container py-4">
+    <h1 class="mb-4">Корзина</h1>
+    {% if items %}
+    <section class="table-responsive">
+        <table class="table align-middle">
+            <thead>
+                <tr>
+                    <th scope="col">Товар</th>
+                    <th scope="col">Цена</th>
+                    <th scope="col">Количество</th>
+                    <th scope="col">Сумма</th>
+                    <th scope="col">Действия</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for item in items %}
+                <tr>
+                    <td>{{ item.name }}</td>
+                    <td>{{ item.price }} руб.</td>
+                    <td>{{ item.quantity }}</td>
+                    <td>{{ item.line_total|floatformat:2 }} руб.</td>
+                    <td>
+                        <form method="post" action="{% url 'pharmacy:cart_update' pk=item.id %}" class="d-inline">
+                            {% csrf_token %}
+                            <input type="hidden" name="action" value="inc">
+                            <button class="btn btn-sm btn-outline-success" title="Увеличить"><i class="fa fa-plus"></i></button>
+                        </form>
+                        <form method="post" action="{% url 'pharmacy:cart_update' pk=item.id %}" class="d-inline">
+                            {% csrf_token %}
+                            <input type="hidden" name="action" value="dec">
+                            <button class="btn btn-sm btn-outline-warning" title="Уменьшить"><i class="fa fa-minus"></i></button>
+                        </form>
+                        <form method="post" action="{% url 'pharmacy:cart_update' pk=item.id %}" class="d-inline">
+                            {% csrf_token %}
+                            <input type="hidden" name="action" value="remove">
+                            <button class="btn btn-sm btn-outline-danger" title="Удалить"><i class="fa fa-trash"></i></button>
+                        </form>
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </section>
+    <section class="d-flex justify-content-between align-items-center mt-3">
+        <form method="post" action="{% url 'pharmacy:cart_clear' %}">
+            {% csrf_token %}
+            <button class="btn btn-outline-secondary">Очистить корзину</button>
+        </form>
+        <span>
+            <strong class="me-3">Итого: {{ total|floatformat:2 }} руб.</strong>
+            <a href="{% url 'pharmacy:checkout' %}" class="btn btn-success">Оплатить</a>
+        </span>
+    </section>
+    {% else %}
+    <p class="text-muted">Корзина пуста.</p>
+    {% endif %}
+</main>
+{% endblock %} 

@@ -1,0 +1,47 @@
+{% extends "pharmacy/base.html" %}
+{% block title %}{{ article.title }}{% endblock %}
+{% block content %}
+<article class="container py-4" itemscope itemtype="https://schema.org/Article">
+    <header class="mb-3">
+        <h1 class="h3" itemprop="headline">{{ article.title }}</h1>
+        <p class="text-muted">Опубликовано: <time itemprop="datePublished" datetime="{{ article.published_date|date:'Y-m-d' }}">{{ article.published_date|date:'d.m.Y' }}</time></p>
+    </header>
+    {% if article.image %}
+    <figure class="mb-3" itemprop="image" itemscope itemtype="https://schema.org/ImageObject">
+        <img src="{{ article.image.url }}" srcset="{{ article.image.url }} 800w, {{ article.image.url }} 1200w" sizes="(max-width: 768px) 100vw, 800px" class="img-fluid" alt="{{ article.title }}" itemprop="url">
+        <figcaption class="text-muted">Иллюстрация к статье</figcaption>
+    </figure>
+    {% endif %}
+    <section class="lead" itemprop="articleBody">{{ article.full_content|linebreaks }}</section>
+
+    <blockquote class="blockquote mt-3" cite="https://ru.wikiquote.org/wiki/Михаил_Булгаков">
+        <p class="mb-0">«Никогда и ничего не просите! Никогда и ничего, и в особенности у тех, кто сильнее вас. Сами предложат и сами всё дадут!»</p>
+        <footer class="blockquote-footer">М. А. Булгаков</footer>
+    </blockquote>
+
+    <section aria-labelledby="defsTitle" class="mt-4">
+        <h2 id="defsTitle" class="h5">Термины по теме</h2>
+        <dl>
+            <dt><mark>Дозировка</mark></dt>
+            <dd>Количество действующего вещества, предписанное к приёму.</dd>
+            <dt>Хранение</dt>
+            <dd>Условия температуры и света для сохранения свойств препарата.</dd>
+        </dl>
+        <p>Комбинации допустимы: <code>paracetamol+ibuprofen</code>. Для отправки формы нажмите <kbd>Enter</kbd>.</p>
+    </section>
+
+    <section class="mt-4" aria-labelledby="mediaTitle">
+        <h2 id="mediaTitle" class="h5">Медиа по теме</h2>
+        <audio controls class="w-100 mb-3">
+            <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_18b65fd39c.mp3?filename=soft-piano-ambient-110088.mp3" type="audio/mpeg">
+        </audio>
+        <video class="w-100" controls poster="{{ article.image.url }}">
+            <source src="https://filesamples.com/samples/video/mp4/sample_640x360.mp4" type="video/mp4">
+        </video>
+    </section>
+
+    <nav class="mt-4">
+        <a href="{% url 'pharmacy:news' %}" class="btn btn-outline-secondary">← Ко всем новостям</a>
+    </nav>
+</article>
+{% endblock %} 

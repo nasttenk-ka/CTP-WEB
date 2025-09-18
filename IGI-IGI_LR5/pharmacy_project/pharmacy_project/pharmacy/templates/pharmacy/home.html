@@ -1,0 +1,183 @@
+{% extends "pharmacy/base.html" %}
+{% load static %}
+
+{% block title %}Главная - Аптека "Здоровье"{% endblock %}
+
+{% block content %}
+<main class="container mt-4">
+    <section aria-label="Рекламные баннеры" class="mb-4">
+        <section id="promoCarousel" class="carousel slide" data-bs-ride="carousel">
+            <section class="carousel-inner">
+                <section class="carousel-item active">
+                    <img src="{% static 'img/banners/banner1.jpg' %}" class="d-block w-100" alt="Скидки на витамины">
+                </section>
+                <section class="carousel-item">
+                    <img src="{% static 'img/banners/banner2.jpg' %}" class="d-block w-100" alt="Бесплатная доставка от 50 руб.">
+                </section>
+                <section class="carousel-item">
+                    <img src="{% static 'img/banners/banner3.jpg' %}" class="d-block w-100" alt="Новинки сезона">
+                </section>
+            </section>
+            <button class="carousel-control-prev" type="button" data-bs-target="#promoCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Предыдущий</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#promoCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Следующий</span>
+            </button>
+        </section>
+    </section>
+
+    <section class="card mb-4">
+        <section class="card-body">
+            <form method="get" class="row g-3">
+                <section class="col-md-4">
+                    <label for="search" class="form-label">Поиск</label>
+                    <input type="text" class="form-control" id="search" name="search" value="{{ search_query }}" placeholder="Введите текст для поиска...">
+                </section>
+                <section class="col-md-3">
+                    <label for="search_field" class="form-label">Поиск по</label>
+                    <select class="form-select" id="search_field" name="search_field">
+                        <option value="name" {% if search_field == 'name' %}selected{% endif %}>Названию</option>
+                        <option value="description" {% if search_field == 'description' %}selected{% endif %}>Описанию</option>
+                        <option value="price_min" {% if search_field == 'price_min' %}selected{% endif %}>Цена от</option>
+                        <option value="price_max" {% if search_field == 'price_max' %}selected{% endif %}>Цена до</option>
+                        <option value="department" {% if search_field == 'department' %}selected{% endif %}>Отделу</option>
+                        <option value="supplier" {% if search_field == 'supplier' %}selected{% endif %}>Поставщику</option>
+                    </select>
+                </section>
+                <section class="col-md-3">
+                    <label for="sort_by" class="form-label">Сортировать по</label>
+                    <select class="form-select" id="sort_by" name="sort_by">
+                        <option value="name" {% if sort_by == 'name' %}selected{% endif %}>Названию</option>
+                        <option value="price" {% if sort_by == 'price' %}selected{% endif %}>Цене</option>
+                        <option value="stock" {% if sort_by == 'stock' %}selected{% endif %}>Количеству</option>
+                        <option value="department" {% if sort_by == 'department' %}selected{% endif %}>Отделу</option>
+                        <option value="supplier" {% if sort_by == 'supplier' %}selected{% endif %}>Поставщику</option>
+                    </select>
+                </section>
+                <section class="col-md-2">
+                    <label for="sort_order" class="form-label">Порядок</label>
+                    <select class="form-select" id="sort_order" name="sort_order">
+                        <option value="asc" {% if sort_order == 'asc' %}selected{% endif %}>По возрастанию</option>
+                        <option value="desc" {% if sort_order == 'desc' %}selected{% endif %}>По убыванию</option>
+                    </select>
+                </section>
+                <section class="col-12">
+                    <button type="submit" class="btn btn-primary">Применить</button>
+                    <a href="{% url 'pharmacy:home' %}" class="btn btn-secondary">Сбросить</a>
+                </section>
+            </form>
+        </section>
+    </section>
+
+    <section class="mb-4">
+        <h5>Быстрые фильтры:</h5>
+        <nav aria-label="Быстрые фильтры" class="d-flex">
+            <section class="btn-group" role="group">
+                <button type="button" class="btn btn-outline-secondary dropdown-toggle" data-bs-toggle="dropdown">Отдел</button>
+                <ul class="dropdown-menu">
+                    {% for department in departments %}
+                    <li><a class="dropdown-item" href="?search={{ department }}&search_field=department">{{ department }}</a></li>
+                    {% endfor %}
+                </ul>
+            </section>
+            <section class="btn-group ms-2" role="group">
+                <button type="button" class="btn btn-outline-secondary dropdown-toggle" data-bs-toggle="dropdown">Поставщик</button>
+                <ul class="dropdown-menu">
+                    {% for supplier in suppliers %}
+                    <li><a class="dropdown-item" href="?search={{ supplier }}&search_field=supplier">{{ supplier }}</a></li>
+                    {% endfor %}
+                </ul>
+            </section>
+        </nav>
+    </section>
+
+    <section aria-labelledby="catalogTitle">
+        <h2 id="catalogTitle" class="h4 mb-3">Каталог препаратов</h2>
+        <section class="row">
+            {% if medications %}
+                {% for medication in medications %}
+                <article class="col-md-4 mb-4">
+                    <section class="card h-100">
+                        {% if medication.photo %}
+                        <img src="{{ medication.photo.url }}" class="card-img-top" alt="{{ medication.name }}">
+                        {% endif %}
+                        <section class="card-body">
+                            <h3 class="card-title h5">{{ medication.name }}</h3>
+                            <p class="card-text">{{ medication.description|truncatewords:20 }}</p>
+                            <p class="card-text">
+                                <small class="text-muted">Отдел: {{ medication.department.name }}</small><br>
+                                <small class="text-muted">Поставщик: {{ medication.supplier.name }}</small>
+                            </p>
+                            <p class="card-text">
+                                <strong>Цена: {{ medication.price }} руб.</strong><br>
+                                <span class="{% if medication.stock > 0 %}text-success{% else %}text-danger{% endif %}">В наличии: {{ medication.stock }} шт.</span>
+                            </p>
+                            {% if medication.prescription_required %}
+                            <aside class="alert alert-warning" role="alert">Требуется рецепт</aside>
+                            {% endif %}
+                        </section>
+                        <footer class="card-footer">
+                            <a href="{% url 'pharmacy:medication_detail' pk=medication.pk %}" class="btn btn-primary">Подробнее</a>
+                        </footer>
+                    </section>
+                </article>
+                {% endfor %}
+            {% else %}
+                <section class="col">
+                    <section class="alert alert-info" role="alert">По вашему запросу ничего не найдено.</section>
+                </section>
+            {% endif %}
+        </section>
+    </section>
+
+    <section class="mt-5" aria-labelledby="lastArticleTitle">
+        <h2 id="lastArticleTitle" class="h4 mb-3">Последняя статья</h2>
+        {% if last_article %}
+        <section class="card">
+            <section class="row g-0">
+                <section class="col-md-4">
+                    <img src="{{ last_article.image.url }}" class="img-fluid rounded-start" alt="{{ last_article.title }}">
+                </section>
+                <section class="col-md-8">
+                    <section class="card-body">
+                        <h3 class="card-title h5">{{ last_article.title }}</h3>
+                        <p class="card-text">{{ last_article.short_content }}</p>
+                        <p class="card-text"><small class="text-muted">Опубликовано: {{ last_article.published_date }}</small></p>
+                    </section>
+                </section>
+            </section>
+        </section>
+        {% else %}
+        <p class="text-muted">Пока нет опубликованных статей.</p>
+        {% endif %}
+    </section>
+
+    <section class="mt-5" aria-labelledby="partnersTitle">
+        <h2 id="partnersTitle" class="h4 mb-3">Наши партнёры</h2>
+        <section class="row row-cols-2 row-cols-md-5 g-3 align-items-center">
+            {% for partner in partners %}
+            <section class="col text-center">
+                <a href="{{ partner.website }}" target="_blank" rel="noopener" class="d-inline-block text-decoration-none">
+                    {% if partner.logo %}
+                    <img src="{{ partner.logo.url }}" alt="{{ partner.name }}" class="img-fluid" style="max-height: 60px;">
+                    {% endif %}
+                    <span class="small mt-2 fw-semibold d-block">{{ partner.name }}</span>
+                </a>
+            </section>
+            {% empty %}
+            <p class="text-muted">Партнёры появятся скоро.</p>
+            {% endfor %}
+        </section>
+    </section>
+</main>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    document.getElementById('sort_by').addEventListener('change', function() { this.form.submit(); });
+    document.getElementById('sort_order').addEventListener('change', function() { this.form.submit(); });
+});
+</script>
+{% endblock %}

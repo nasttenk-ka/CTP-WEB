@@ -1,0 +1,29 @@
+{% extends "pharmacy/base.html" %}
+
+{% block title %}Вопросы и ответы - Аптека "Здоровье"{% endblock %}
+
+{% block content %}
+<main class="container py-4">
+<h2>Часто задаваемые вопросы</h2>
+
+<section class="accordion" id="faqAccordion">
+    {% for faq in questions %}
+    <section class="accordion-item">
+        <h3 class="accordion-header" id="heading{{ forloop.counter }}">
+            <button class="accordion-button {% if not forloop.first %}collapsed{% endif %}" type="button" data-bs-toggle="collapse" data-bs-target="#collapse{{ forloop.counter }}">
+                {{ faq.question }}
+            </button>
+        </h3>
+        <section id="collapse{{ forloop.counter }}" class="accordion-collapse collapse {% if forloop.first %}show{% endif %}" aria-labelledby="heading{{ forloop.counter }}" data-bs-parent="#faqAccordion">
+            <section class="accordion-body">
+                <p class="text-muted small">Добавлено: <time datetime="{{ faq.created_at|date:'Y-m-d' }}">{{ faq.created_at|date:'d.m.Y' }}</time></p>
+                {{ faq.answer|linebreaks }}
+            </section>
+        </section>
+    </section>
+    {% empty %}
+    <section class="alert alert-info">Раздел вопросов и ответов находится в разработке</section>
+    {% endfor %}
+</section>
+</main>
+{% endblock %}

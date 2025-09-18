@@ -1,0 +1,120 @@
+{% extends "pharmacy/base.html" %}
+{% load static %}
+
+{% block title %}О компании - Аптека "Здоровье"{% endblock %}
+
+{% block content %}
+<main class="container py-5" id="top" itemscope itemtype="https://schema.org/Organization">
+    <header class="mb-5">
+        <h1 class="text-center" itemprop="name">О компании «Фармацевтика»</h1>
+        {% if company_info and company_info.logo %}
+        <figure class="text-center mt-3" itemprop="logo" itemscope itemtype="https://schema.org/ImageObject">
+            <img src="{{ company_info.logo.url }}" class="img-fluid" alt="Логотип компании" itemprop="url">
+            <figcaption class="text-muted">Наш логотип</figcaption>
+        </figure>
+        {% endif %}
+        {% if company_info %}
+        <p class="lead" itemprop="description">{{ company_info.content }}</p>
+        {% endif %}
+        <p>
+            <abbr title="Европейский союз">ЕС</abbr> стандарты качества и <dfn title="Доброкачественная производственная практика">GMP</dfn> соблюдаются на всех этапах. Как говорил классик: <q cite="https://who.int">здоровье — главное богатство</q>.
+        </p>
+        <blockquote cite="https://who.int" class="blockquote">
+            <p class="mb-0">«Здоровье — это состояние полного физического, психического и социального благополучия.»</p>
+            <p> </p>
+            <footer class="blockquote-footer">ВОЗ</footer>
+        </blockquote>
+        <figure class="mt-3">
+            <blockquote class="blockquote">
+                <p class="mb-0">Начинать всегда стоит с того, что сеет сомнения.</p>
+            </blockquote>
+            <figcaption class="blockquote-footer"><cite>М. А. Булгаков</cite></figcaption>
+        </figure>
+    </header>
+
+    <nav class="mb-4" aria-label="Внутренняя навигация">
+        <a href="#history" class="me-3">История</a>
+        <a href="#requisites" class="me-3">Реквизиты</a>
+        <a href="#media" class="me-3">Медиа</a>
+        <a href="#certificate">Сертификат</a>
+    </nav>
+
+    <section id="history" aria-labelledby="historyTitle" class="mb-5">
+        <h2 id="historyTitle" class="h4">История по годам</h2>
+        {% if history %}
+        <ul class="list-group">
+            {% for item in history %}
+            <li class="list-group-item">
+                <strong><time datetime="{{ item.year }}-01-01">{{ item.year }}</time>:</strong> {{ item.event }} — {{ item.description }}
+            </li>
+            {% endfor %}
+        </ul>
+        {% else %}
+        <p class="text-muted">Данные об истории пока не добавлены.</p>
+        {% endif %}
+    </section>
+
+    <section id="requisites" aria-labelledby="reqTitle" class="mb-5">
+        <h2 id="reqTitle" class="h4">Реквизиты</h2>
+        {% if requisites %}
+        <table class="table table-bordered" data-section="requisites">
+            <caption class="text-muted">Таблица реквизитов компании</caption>
+            <thead>
+                <tr>
+                    <th id="th-name" scope="col">Наименование</th>
+                    <th id="th-value" scope="col">Значение</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for rec in requisites %}
+                <tr>
+                    <td headers="th-name">{{ rec.name }}</td>
+                    <td headers="th-value">{{ rec.value }}</td>
+                </tr>
+                {% endfor %}
+                </tr>
+            </tbody>
+        </table>
+        {% else %}
+        <p class="text-muted">Реквизиты пока не заполнены.</p>
+        {% endif %}
+    </section>
+
+    <section id="media" aria-labelledby="mediaTitle" class="mb-5">
+        <h2 id="mediaTitle" class="h4">Медиа</h2>
+
+         <figure class="text-center mb-4">
+        <img src="{% static 'img/ikonkatwo.avif' %}" 
+             alt="Иконка медицинской тематики" 
+             class="img-fluid rounded"
+             style="max-width: 300px;">
+        <figcaption class="text-muted mt-2">Логотип</figcaption>
+    </figure>
+        
+        <video class="w-100 mt-3" controls>
+            <source src="{% static 'img/Видеоролик _Артериальное давление_.mp4' %}" type="video/mp4">
+           
+        </video>
+        <small class="text-muted">Артериальное давление - руководство для пациентов</small>
+            
+        <audio controls class="w-100 mt-3">
+            <source src="{% static 'img/city-bgm-336601.mp3' %}" type="audio/mpeg">
+        </audio>
+        
+        
+    </section>
+
+    <section id="certificate" aria-labelledby="certTitle" class="mb-5">
+        <h2 id="certTitle" class="h4">Сертификат</h2>
+        <p>
+            Настоящим подтверждается, что организации соответствует всем установленным требованиям. 
+            Сертификат действителен до <time datetime="2030-12-31">31.12.2030</time>.
+        </p>
+        <img src="{% static 'img/setificat.png' %}" alt="Сертификат" class="img-fluid d-block mx-auto" style="max-width:600px;">
+        <small class="text-muted d-block text-center mt-2">Сертификат компании</small>
+        
+        <p class="mt-2">Скачать сертификат: <a href="{% static 'img/setificat.png' %}" download>скачать изображение</a></p>
+        <p><a href="#top">Наверх ↑</a></p>
+    </section>
+</main>
+{% endblock %}

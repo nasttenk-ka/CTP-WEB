@@ -1,0 +1,179 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Фармацевтика{% endblock %}</title>
+    <meta name="description" content="Аптека Здоровье — медикаменты, новости, вакансии, отзывы. Онлайн-заказ и пункты выдачи.">
+    <meta name="keywords" content="аптека, медикаменты, лекарства, заказ, новости, вакансии, отзывы, промокоды">
+    <link rel="icon" href="{% static 'img/ikonkatrhee.png' %}" type="image/png">
+    <link rel="apple-touch-icon" href="{% static 'img/ikonkatrhee.png' %}">
+    <meta property="og:title" content="Аптека Здоровье">
+    <meta property="og:description" content="Онлайн-заказ лекарств, новости и полезная информация.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="{% static 'img/og-banner.png' %}">
+    <meta property="og:locale" content="ru_RU">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Аптека Здоровье",
+      "url": "https://example.local/",
+      "logo": "{{ request.build_absolute_uri|default:'' }}{% static 'img/ikonkatwo.avif' %}",
+      "sameAs": [
+        "https://vk.com/example",
+        "https://t.me/example"
+      ]
+    }
+    </script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="{% static 'css/style.css' %}" rel="stylesheet">
+</head>
+<body class="body-menu">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <section class="container">
+            <a class="navbar-brand" href="{% url 'pharmacy:home' %}">
+                <i class="fas fa-mortar-pestle me-2"></i>
+                Фармацевтика
+            </a>
+
+            
+            <section class="d-flex align-items-center">
+                <section class="weather-widget me-3" id="weatherWidget">
+                    <span class="loading-spinner">
+                    <span class="visually-hidden">Загрузка...</span>
+                    </span>
+                </section>
+                <section class="time-widget" id="timeWidget">
+                    <i class="far fa-clock me-2"></i>
+                    <span id="currentTime"></span>
+                </section>
+                <a href="{% url 'pharmacy:cart_detail' %}" class="btn btn-outline-light ms-3">
+                    <i class="fa fa-shopping-cart me-1"></i> Корзина
+                </a>
+            </section>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <section class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="{% url 'pharmacy:home' %}">Главная</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{% url 'pharmacy:about' %}">О компании</a>
+                    </li>
+
+                    {% if user.is_authenticated %}
+                        {% if user.user_type == 'C' %}
+                            <li class="nav-item">
+                                <a class="nav-link" href="{% url 'pharmacy:create_order' %}">Оформить заказ</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="{% url 'pharmacy:my_orders' %}">Мои заказы</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="{% url 'pharmacy:pickup_points' %}">Пункты выдачи</a>
+                            </li>
+                        {% elif user.user_type == 'E' %}
+                            <li class="nav-item">
+                                <a class="nav-link" href="{% url 'pharmacy:sales' %}">Продажи</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="{% url 'pharmacy:supplier_list' %}">Поставщики</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="{% url 'pharmacy:medication_list' %}">Медикаменты</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="{% url 'pharmacy:sales' %}">Отзывы</a>
+                            </li>
+                        {% endif %}
+                    {% else %}
+                        <li class="nav-item">
+                            <a class="nav-link" href="{% url 'pharmacy:promocodes' %}">Промокоды</a>
+                        </li>
+                    {% endif %}
+                    <li class="nav-item">
+                        <a class="nav-link" href="{% url 'pharmacy:news' %}">Новости</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{% url 'pharmacy:reviews' %}">Отзывы</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{% url 'pharmacy:vacancies' %}">Вакансии</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{% url 'pharmacy:contacts' %}">Контакты</a>
+                    </li>
+                </ul>
+
+                <section class="d-flex align-items-center">
+                    {% if user.is_authenticated %}
+                        <span class="user-greeting">Здравствуйте, {{ user.first_name }}</span>
+                        <a href="{% url 'pharmacy:profile' %}" class="btn btn-outline-light me-2">Профиль</a>
+                        <a href="{% url 'pharmacy:logout' %}" class="btn btn-danger">Выйти</a>
+                    {% else %}
+                        <a href="{% url 'pharmacy:login' %}" class="btn btn-outline-light me-2">Войти</a>
+                        <a href="{% url 'pharmacy:register' %}" class="btn btn-success">Регистрация</a>
+                    {% endif %}
+                </section>
+            </section>
+        </section>
+    </nav>
+
+    <main class="container">
+        {% if messages %}
+            {% for message in messages %}
+                <section class="alert alert-{{ message.tags }} alert-dismissible fade show mt-3" role="alert">
+                    {{ message }}
+                    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                </section>
+            {% endfor %}
+        {% endif %}
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer class="bg-light text-center text-lg-start mt-5">
+        <section class="text-center p-3 bg-primary text-white">
+            © {% now "Y" %} Аптека "Здоровье". Все права защищены.
+            <a href="{% url 'pharmacy:privacy_policy' %}" class="text-white ms-3">Политика конфиденциальности</a>
+        </section>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    {% block extra_js %}{% endblock %}
+    <script>
+    function updateTime() {
+        const now = new Date();
+        const options = { timeZone: 'Europe/Minsk', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false };
+        document.getElementById('currentTime').textContent = now.toLocaleTimeString('ru-RU', options);
+    }
+    setInterval(updateTime, 1000); updateTime();
+    async function updateWeather() {
+        try {
+            const response = await fetch('/api/weather/minsk/');
+            const data = await response.json();
+            if (data.error) throw new Error(data.error);
+            const weatherHtml = `
+                <img src="https://openweathermap.org/img/wn/${data.icon}@2x.png" class="weather-icon" alt="Погода">
+                <span class="weather-info">
+                    <span class="weather-temp">${data.temp}°C</span>
+                    <span class="weather-desc">${data.description}</span>
+                </span>`;
+            document.getElementById('weatherWidget').innerHTML = weatherHtml;
+        } catch (error) {
+            document.getElementById('weatherWidget').innerHTML = '<span class="text-warning"><i class="fas fa-exclamation-triangle"></i> Ошибка загрузки погоды</span>';
+        }
+    }
+    updateWeather(); setInterval(updateWeather, 300000);
+    </script>
+
+</body>
+</html>

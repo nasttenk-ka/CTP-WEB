@@ -1,0 +1,45 @@
+{% extends "pharmacy/base.html" %}
+{% block title %}Оплата{% endblock %}
+{% block content %}
+<main class="container py-4">
+    <h1 class="mb-4">Оплата</h1>
+    <section class="card">
+        <section class="card-body">
+            <h2 class="h5">Состав заказа</h2>
+            <ul>
+                {% for id, item in cart.items %}
+                <li>{{ item.name }} — {{ item.quantity }} x {{ item.price }} руб.</li>
+                {% endfor %}
+            </ul>
+            <form method="post">
+                {% csrf_token %}
+                <section class="mb-3">
+                    <label class="form-label">Промокод</label>
+                    <select name="promo_code" class="form-select">
+                        <option value="">Без промокода</option>
+                        {% for p in promos %}
+                        <option value="{{ p.code }}">{{ p.code }} — скидка {{ p.discount }}%</option>
+                        {% endfor %}
+                    </select>
+                </section>
+                <p class="fw-bold">Итого к оплате: {{ total|floatformat:2 }} руб.</p>
+                <section class="mb-3">
+                    <label class="form-label">Номер карты (демо)</label>
+                    <input type="text" class="form-control" placeholder="0000 0000 0000 0000" required>
+                </section>
+                <section class="row g-3">
+                    <section class="col-md-6">
+                        <label class="form-label">Срок (MM/YY)</label>
+                        <input type="text" class="form-control" placeholder="12/34" required>
+                    </section>
+                    <section class="col-md-6">
+                        <label class="form-label">CVC</label>
+                        <input type="text" class="form-control" placeholder="123" required>
+                    </section>
+                </section>
+                <button type="submit" class="btn btn-success mt-3">Оплатить</button>
+            </form>
+        </section>
+    </section>
+</main>
+{% endblock %} 
